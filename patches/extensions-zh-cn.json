@@ -1,0 +1,44 @@
+{
+  "vscode.dotenv": {
+    "package": {
+      "displayName": "Dotenv 语言基础支持",
+      "description": "为 dotenv（.env）配置文件提供语法高亮与括号匹配支持。"
+    }
+  },
+  "vscode.git": {
+    "package": {
+      "command.merge2": "合并",
+      "command.rebase2": "变基",
+      "command.createFrom": "基于此创建...",
+      "command.deleteWorktree2": "删除工作树",
+      "command.stashView2": "查看储藏",
+      "command.graphCompareRef": "与...比较",
+      "command.graphCompareWithMergeBase": "与合并基线比较",
+      "command.graphCompareWithRemote": "与远程分支比较",
+      "command.deleteRef": "删除"
+    }
+  },
+  "vscode.github-authentication": {
+    "package": {
+      "config.github-authentication.preferDeviceCodeFlow.description": "启用后，优先使用设备代码流（Device Code Flow）进行身份验证，而非其他可用验证流。这在 WSL 等本地回调服务器或 URL 处理程序无法正常工作的环境中非常有用。"
+    }
+  },
+  "vscode.html-language-features": {
+    "package": {
+      "html.suggest.hideEndTagSuggestions.desc": "控制内置 HTML 语言支持是否提供闭合标签建议。禁用后，将不再显示如 `</div>` 的结束标签补全。"
+    }
+  },
+  "vscode.mermaid-chat-features": {
+    "package": {
+      "displayName": "Mermaid 对话图表功能",
+      "description": "为内置对话添加 Mermaid 图表渲染支持。",
+      "config.enabled.description": "启用在对话回复中进行实验性 Mermaid 图表渲染的工具。"
+    }
+  },
+  "vscode.typescript-language-features": {
+    "package": {
+      "typescript.implementationsCodeLens.showOnAllClassMethods": "启用或禁用在所有类方法上方显示“实现”CodeLens（而不仅限于抽象方法）。",
+      "typescript.problemMatchers.tsgo-watch.label": "TypeScript 问题（监视模式）"
+    }
+  }
+}

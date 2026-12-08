@@ -1,0 +1,8 @@
+.git/**
+.gitignore
+patches/**
+scripts/**
+test/**
+scratch/**
+node_modules/**
+*.vsix

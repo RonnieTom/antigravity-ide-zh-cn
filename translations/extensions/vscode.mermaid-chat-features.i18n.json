@@ -1,0 +1,17 @@
+{
+	"": [
+		"--------------------------------------------------------------------------------------------",
+		"Copyright (c) Microsoft Corporation. All rights reserved.",
+		"Licensed under the MIT License. See License.txt in the project root for license information.",
+		"Antigravity IDE Simplified Chinese Supplement & Customizations.",
+		"--------------------------------------------------------------------------------------------"
+	],
+	"version": "1.0.0",
+	"contents": {
+		"package": {
+			"displayName": "Mermaid 对话图表功能",
+			"description": "为内置对话添加 Mermaid 图表渲染支持。",
+			"config.enabled.description": "启用在对话回复中进行实验性 Mermaid 图表渲染的工具。"
+		}
+	}
+}

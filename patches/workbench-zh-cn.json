@@ -1,0 +1,1679 @@
+{
+  "vs/base/common/constants/appMetadata": {
+    "app.name": "Antigravity IDE",
+    "app.description": "Google Antigravity IDE - 体验智能开发新高度"
+  },
+  "vs/base/common/policy": {
+    "extensionsConfigurationTitle": "扩展",
+    "terminalIntegratedConfigurationTitle": "集成终端",
+    "interactiveSessionConfigurationTitle": "对话",
+    "telemetryConfigurationTitle": "遥测",
+    "updateConfigurationTitle": "更新"
+  },
+  "vs/editor/common/config/editorOptions": {
+    "hover.enabled.on": "悬停提示已启用。",
+    "hover.enabled.off": "悬停提示已禁用。",
+    "hover.enabled.onKeyboardModifier": "按住 `{0}` 或 `Alt` 时显示悬停提示（与 `#editor.multiCursorModifier#` 相反的修饰键）",
+    "inlineSuggest.suppressInSnippetMode": "控制在处于代码片段模式时是否抑制内联建议。",
+    "inlineSuggest.emptyResponseInformation": "控制是否发送来自内联建议提供程序的请求信息。",
+    "inlineSuggest.edits.showLongDistanceHint": "控制是否显示长距离内联建议。"
+  },
+  "vs/editor/common/core/editorColorRegistry": {
+    "inactiveLineHighlight": "编辑器未聚焦时，光标所在行高亮的背景颜色。"
+  },
+  "vs/editor/common/editorContextKeys": {
+    "inMultiDiffEditor": "当前上下文是否为多文件差异编辑器"
+  },
+  "vs/editor/common/standaloneStrings": {
+    "gotoOffsetActionLabel": "转到偏移量..."
+  },
+  "vs/editor/contrib/antigravityEditorInfoWidget/browser/debug/antigravityDebugInfoWidget": {
+    "antigravity.toggleDebugInfoWidget": "切换调试信息小组件"
+  },
+  "vs/editor/contrib/gotoError/browser/gotoError": {
+    "antigravityExplainProblem.label": "解释并修复问题"
+  },
+  "vs/editor/contrib/hover/browser/hoverCopyButton": {
+    "hover.copy": "复制",
+    "hover.copied": "已复制到剪贴板"
+  },
+  "vs/editor/contrib/hover/browser/markerHoverParticipant": {
+    "antigravity explain and fix problem": "解释并修复"
+  },
+  "vs/editor/contrib/inlineCompletions/browser/controller/commands": {
+    "inlineSuggest.trigger.description": "在编辑器中触发内联建议。",
+    "inlineSuggest.trigger.args": "触发内联建议的选项。",
+    "noInlineSuggestionAvailable": "当前没有可用的内联建议。",
+    "action.inlineSuggest.acceptAlternativeAction": "接受内联建议替代操作"
+  },
+  "vs/editor/contrib/inlineCompletions/browser/controller/inlineCompletionContextKeys": {
+    "inlineSuggestionAlternativeActionVisible": "内联建议的替代操作当前是否可见。",
+    "disableDebounce": "是否应为内联建议禁用防抖",
+    "antigravity.customCompletionShown": "当前是否正显示任何自定义 {0} 补全界面"
+  },
+  "vs/editor/contrib/inlineCompletions/browser/model/renameSymbolProcessor": {
+    "rename": "重命名"
+  },
+  "vs/editor/contrib/inlineCompletions/browser/view/inlineEdits/components/gutterIndicatorMenu": {
+    "snooze": "暂停提示"
+  },
+  "vs/editor/contrib/inlineCompletions/browser/view/inlineEdits/components/gutterIndicatorView": {
+    "inlineSuggestion": "内联建议"
+  },
+  "vs/editor/contrib/inlineCompletions/browser/view/inlineEdits/inlineEditsViews/inlineEditsWordReplacementView": {
+    "labelOccurence": "{0} 1 个匹配项",
+    "labelOccurences": "{0} {1} 个匹配项",
+    "shiftToSeeOccurences": "{0} 显示匹配项"
+  },
+  "vs/editor/contrib/quickAccess/browser/gotoLineQuickAccess": {
+    "gotoLine.noEditor": "请先打开文本编辑器，然后再转到行或偏移量。",
+    "gotoLine.ariaLabel": "当前位置: 第 {0} 行，第 {1} 列。{2}",
+    "gotoLineToggle": "使用从零开始的偏移量",
+    "gotoLine.offsetPromptZero": "输入要转到的字符位置 (从 0 到 {0})。",
+    "gotoLine.offsetPrompt": "输入要转到的字符位置 (从 1 到 {0})。",
+    "gotoLine.goToPosition": "按 \"Enter\" 转到第 {0} 行第 {1} 列。",
+    "gotoLine.linePrompt": "输入要转到的行号 (从 1 到 {0})。",
+    "gotoLine.lineColumnPrompt": "按 \"Enter\" 转到第 {0} 行，或输入冒号 : 添加列号。",
+    "gotoLine.columnPrompt": "按 \"Enter\" 转到第 {0} 行，或输入列号 (从 1 到 {1})。"
+  },
+  "vs/editor/contrib/suggest/browser/suggestController": {
+    "inDebugRepl": "当焦点位于调试控制台中时为 true，否则为 false。"
+  },
+  "vs/editor/contrib/suggest/browser/suggestWidgetRenderer": {
+    "acceptSuggestion": "接受建议"
+  },
+  "vs/platform/antigravityAnalytics/common/antigravityAnalyticsAction": {
+    "sendAnalyticsAction": "发送分析数据",
+    "uploadErrorAction": "上传错误",
+    "logObservabilityDataAction": "记录可观测性数据"
+  },
+  "vs/platform/antigravityAuthNew/common/antigravityLoginWithRedirect": {
+    "loginWithRedirect": "通过重定向登录"
+  },
+  "vs/platform/dialogs/electron-main/dialogMainService": {
+    "selectFolder": "选择文件夹(&&S)"
+  },
+  "vs/platform/hover/browser/hoverWidget": {
+    "hoverhint": "按住 {0} 键悬停鼠标"
+  },
+  "vs/platform/hover/browser/updatableHoverWidget": {
+    "iconLabel.loading": "正在加载..."
+  },
+  "vs/platform/jetskiAgentWindow/common/jetskiAgentMode.contribution": {
+    "jetskiConfiguration": "智能体窗口",
+    "antigravity.enableAgentMode": "启用后，启动时将打开一个专用的非代码编辑器窗口，用于直接交互 {0} 的智能体优先体验。"
+  },
+  "vs/platform/jetskiAgentWindow/electron-browser/settingsDevtools": {
+    "toggleSettingsDevTools": "切换设置开发者工具",
+    "IDE": "{0}"
+  },
+  "vs/platform/jetskiAgentWindow/electron-main/showAboutDialog": {
+    "aboutDetail": "{0} 版本: {1}\nVSCode OSS 版本: {2}\n提交: {3}\n日期: {4}\nElectron: {5}\nChromium: {6}\nNode.js: {7}\nV8: {8}\n操作系统: {9}\n语言服务器 CL: {10}"
+  },
+  "vs/platform/jetskiWindow/electron-main/jetskiWindowService": {
+    "jetskiConfiguration": "Jetski",
+    "jetski.showHiddenWindowsAfterDelay": "10 秒后自动显示已隐藏的窗口"
+  },
+  "vs/platform/menubar/electron-main/menubar": {
+    "mWorkspace": "工作区(&&W)"
+  },
+  "vs/platform/native/electron-main/nativeHostMainService": {
+    "noSymlinksCreated": "无法安装 Shell 命令“{0}”。",
+    "noSymlinksUninstalled": "无法卸载 Shell 命令“{0}”。",
+    "targetMissing": "无法在“{0}”找到 Shell 脚本"
+  },
+  "vs/platform/quickinput/browser/commandsQuickAccess": {
+    "removeFromRecentlyUsed": "从最近使用中移除"
+  },
+  "vs/platform/request/common/request": {
+    "systemCertificatesNode": "控制是否使用 Node.js 内置支持加载系统证书。更改此设置后请重新加载窗口。在[远程开发](https://aka.ms/vscode-remote)期间且 {0} 设置禁用时，可在本地和远程设置中分别配置此项。",
+    "networkInterfaceCheckInterval": "控制检查网络接口变更以使代理缓存失效的时间间隔(秒)。设为 -1 表示禁用。在[远程开发](https://aka.ms/vscode-remote)期间且 {0} 设置禁用时，可在本地和远程设置中分别配置此项。"
+  },
+  "vs/platform/telemetry/common/telemetryService": {
+    "telemetry.antigravityCodeSnippet": "要管理 {0} 如何存储代码片段遥测数据，请访问你的 [IDE 账户设置]({1})。\n"
+  },
+  "vs/platform/theme/common/colors/antigravityCustomColors": {
+    "starkButtonBackground": "高对比度按钮使用的背景颜色。",
+    "starkButtonForeground": "高对比度按钮使用的前景颜色。",
+    "starkButtonHoverBackground": "悬停在高对比度按钮上时使用的背景颜色。",
+    "listHoverBackgroundSubtle": "更柔和版本的列表悬停背景颜色。"
+  },
+  "vs/platform/theme/common/colors/antigravityDiffColors": {
+    "diffEditorInsertedLighter": "已插入文本的较浅背景颜色。此颜色不得为完全不透明，以免遮挡底层装饰。",
+    "diffEditorInsertedDarker": "已插入文本的较深背景颜色。此颜色不得为完全不透明，以免遮挡底层装饰。",
+    "diffEditorInsertedFallback": "已插入文本的回退背景颜色。此颜色不得为完全不透明，以免遮挡底层装饰。"
+  },
+  "vs/platform/theme/common/colors/miscColors": {
+    "scrollbarBackground": "滚动条轨道背景颜色。"
+  },
+  "vs/platform/update/electron-main/updateService.linux": {
+    "jetski_update_available_message": "有可用的 Jetski 更新",
+    "jetski_update_available_detail": "发现新版本的 Jetski。\n\n当前版本: {0}\n最新版本: {1}\n\n建议使用 go/jetski-linux-installer 进行更新。\n\n注意: 如果你已更新但仍看到此消息，可能是后台仍有旧的 Jetski 进程在运行，可执行 `pkill jetski` 结束它。",
+    "close": "关闭",
+    "update_instructions": "更新说明...",
+    "linux_update_available_message": "有可用更新",
+    "linux_update_available_detail": "发现 IDE 新版本 ({0})。\n\n如果你最初通过系统包管理器 (例如 apt) 安装，可通过常规系统更新流程获取新版。\n\n如果你最初通过压缩包安装 Antigravity，可按下方说明手动下载新压缩包。"
+  },
+  "vs/server/node/serverEnvironmentService": {
+    "reconnection-grace-time": "覆盖重新连接宽限时间窗口(秒)。默认为 10800 (3 小时)。"
+  },
+  "vs/workbench/api/browser/mainThreadAuthentication": {
+    "dcrCopyUrlsAndProceed": "复制 URI 并继续",
+    "dcrFailedToCopy": "无法将重定向 URI 复制到剪贴板。"
+  },
+  "vs/workbench/api/browser/mainThreadChatSessions": {
+    "chatEditorContributionName": "{0}"
+  },
+  "vs/workbench/api/browser/mainThreadMcp": {
+    "mcpAuthSessionRemoved": "已移除 {0} 的身份验证会话，正在停止服务器"
+  },
+  "vs/workbench/api/browser/viewsExtensionPoint": {
+    "views.container.auxiliaryactivitybar": "向辅助活动栏贡献视图容器",
+    "vscode.extension.contributes.view.initialState.forcedVisible": "即使容器强制折叠，该视图也会保持展开。",
+    "views.agentSessions": "向活动栏中的“智能体会话”容器贡献视图。要贡献到此容器，必须启用 'chatSessionsProvider' API 提案。",
+    "RequiresChatSessionsProposedAPI": "视图容器“{0}”需要 'enabledApiProposals: [\"chatSessionsProvider\"]'。"
+  },
+  "vs/workbench/api/common/configurationExtensionPoint": {
+    "accessibility": "辅助功能设置",
+    "advanced": "高级设置默认在设置编辑器中隐藏，除非用户选择显示高级设置。",
+    "experimental": "实验性设置可能会发生变更，并在未来版本中移除。",
+    "preview": "预览版设置可用于在功能定型前抢先试用。",
+    "telemetry": "遥测设置",
+    "usesOnlineServices": "使用联机服务的设置"
+  },
+  "vs/workbench/browser/actions/helpActions": {
+    "miProvideFeedback": "提供反馈(&&F)",
+    "provideFeedback": "提供反馈",
+    "downloadDiagnostics": "下载诊断信息"
+  },
+  "vs/workbench/browser/actions/layoutActions": {
+    "moveSecondSidebarLeft": "将辅助侧边栏向左移动",
+    "moveSecondSidebarRight": "将辅助侧边栏向右移动",
+    "compositePart.showSideBarLabel": "显示主侧边栏",
+    "auxiliaryActivityBar": "辅助活动栏"
+  },
+  "vs/workbench/browser/actions/windowActions": {
+    "openedRecentlyOpenedFolder": "在新窗口中打开文件夹",
+    "openedRecentlyOpenedWorkspace": "在新窗口中打开工作区",
+    "activeOpenedRecentlyOpenedFolder": "在当前窗口中打开文件夹",
+    "activeOpenedRecentlyOpenedWorkspace": "在当前窗口中打开工作区"
+  },
+  "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart": {
+    "menu": "菜单",
+    "hideMenu": "隐藏菜单",
+    "auxiliary activity bar position": "辅助活动栏位置",
+    "miDefaultAuxiliaryActivityBar": "默认(&&D)",
+    "default": "默认",
+    "miTopAuxiliaryActivityBar": "顶部(&&T)",
+    "top": "顶部",
+    "miBottomAuxiliaryActivityBar": "底部(&&B)",
+    "bottom": "底部",
+    "miHideAuxiliaryActivityBar": "隐藏(&&H)",
+    "hide": "隐藏",
+    "positionAuxiliaryActivituBar": "辅助活动栏位置",
+    "positionAuxiliaryActivityBarDefault": "将辅助活动栏移至侧边",
+    "positionAuxiliaryActivityBarTop": "将辅助活动栏移至顶部",
+    "positionAuxiliaryActivityBarBottom": "将辅助活动栏移至底部",
+    "hideAuxiliaryActivityBar": "隐藏辅助活动栏"
+  },
+  "vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions": {
+    "hide second side bar": "隐藏辅助侧边栏",
+    "show second side bar": "显示辅助侧边栏"
+  },
+  "vs/workbench/browser/parts/auxiliarybar/auxiliaryBarPart": {
+    "toggleAuxiliaryActivityBar": "切换辅助活动栏可见性"
+  },
+  "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome": {
+    "OnboardingStepUnchecked": "用于表示尚未完成的入门引导步骤",
+    "OnboardingStepChecked": "用于表示已完成的入门引导步骤",
+    "watermark.chatWithCode": "与智能体一起编程",
+    "antigravityWelcome.recentWorkspaces": "工作区",
+    "antigravityWelcome.openFolder": "打开文件夹",
+    "antigravityWelcome.cloneRepository": "克隆存储库",
+    "antigravityWelcome.googleInternal.openFigWorkspace": "打开 Fig 工作区",
+    "antigravityWelcome.googleInternal.sshCloudtop": "连接到 Cloudtop",
+    "antigravityWelcome.generateProject": "生成项目",
+    "show more recents": "显示全部最近文件夹 {0}",
+    "showAll": "显示更多...",
+    "antigravityWelcome.googleExtensions": "Google 扩展",
+    "antigravityWelcome.googleDataCloud.cta": "下载",
+    "antigravityWelcome.installExtension.confirm": "要安装 {0} 吗?",
+    "antigravityWelcome.installExtension.detail": "为你的智能 IDE 引入 Google Data Cloud 的完整功能。",
+    "antigravityWelcome.installExtension.yes": "是，安装",
+    "antigravityWelcome.installExtension.cancel": "取消",
+    "antigravityWelcome.installExtension.installing": "正在安装 {0}...",
+    "antigravityWelcome.installExtension.success": "{0} 安装成功!",
+    "antigravityWelcome.installExtension.error": "安装 {0} 失败: {1}",
+    "antigravityWelcome.gcloudDetected": "检测到 Google Cloud SDK。安装 Google 扩展以增强你的工作流。",
+    "antigravityWelcome.installExtensions": "安装扩展",
+    "antigravityWelcome.remindLater": "稍后提醒我"
+  },
+  "vs/workbench/browser/parts/editor/editorStatus": {
+    "addToGitignore": "添加到 .gitignore",
+    "noGitignoreFile": "工作区中不存在 .gitignore 文件",
+    "cannotReadGitignore": "无法读取 .gitignore",
+    "alreadyInGitignore": "文件已在 .gitignore 中",
+    "addToGitignoreError": "将文件添加到 .gitignore 失败: {0}"
+  },
+  "vs/workbench/browser/parts/globalCompositeBar": {
+    "noAccounts": "你尚未登录任何账户",
+    "antigravity profile": "配置文件"
+  },
+  "vs/workbench/browser/parts/titlebar/menubarControl": {
+    "mWorkspace": "工作区(&&W)"
+  },
+  "vs/workbench/browser/parts/titlebar/titlebarPart": {
+    "quickOpen": "快速打开"
+  },
+  "vs/workbench/browser/workbench.contribution": {
+    "swipeToNavigate": "使用三指水平轻扫在已打开的文件间导航。请注意，需要在“系统偏好设置 > 触控板 > 更多手势”中设为“用两指或三指轻扫”。",
+    "showAskInChat": "控制命令面板底部是否显示“在对话中询问”选项。",
+    "auxiliaryActivityBarLocation": "控制辅助活动栏相对于辅助侧边栏的位置。",
+    "workbench.auxiliaryActivityBar.location.default": "在辅助侧边栏侧面显示辅助活动栏。",
+    "workbench.auxiliaryActivityBar.location.top": "在辅助侧边栏顶部显示辅助活动栏。",
+    "workbench.auxiliaryActivityBar.location.bottom": "在辅助侧边栏底部显示辅助活动栏。",
+    "workbench.auxiliaryActivityBar.location.hide": "在辅助侧边栏中隐藏辅助活动栏。"
+  },
+  "vs/workbench/contrib/accessibility/browser/accessibilityConfiguration": {
+    "verbosity.terminalChatOutput.description": "提供有关如何在辅助功能视图中打开对话终端输出的信息。"
+  },
+  "vs/workbench/contrib/antigravityAgentSidePanel/browser/agentWorkbenchServiceProvider.contribution": {
+    "explainAndFixProblem": "{0}: 解释并修复问题",
+    "sendPromptToAgentPanel": "{0}: 发送提示词到智能体面板"
+  },
+  "vs/workbench/contrib/antigravityCascade/browser/antigravityCascade.contribution": {
+    "openAgent": "切换智能体面板"
+  },
+  "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution": {
+    "createWorkflow": "新建工作流",
+    "IDE": "{0}",
+    "createWorkflowDescription": "在当前工作区中新建工作流文件。",
+    "createGlobalWorkflow": "新建全局工作流",
+    "createGlobalWorkflowDescription": "新建全局工作流文件。",
+    "createRule": "新建规则",
+    "createRuleDescription": "新建规则文件。"
+  },
+  "vs/workbench/contrib/antigravityFeedback/browser/antigravityFeedback.contribution": {
+    "openDocs": "文档",
+    "reportIssue": "报告问题",
+    "AntigravityChangelog": "更新日志",
+    "AntigravityDiagnostics": "下载诊断信息"
+  },
+  "vs/workbench/contrib/antigravityMcpService/browser/antigravityMcp.contribution": {
+    "antigravityPluginPage": "{0} 插件页面",
+    "antigravityConfigurePluginsPage": "{0} 配置 MCP 页面",
+    "openConfigurePluginsPage": "{0}: 管理 MCP 服务器"
+  },
+  "vs/workbench/contrib/antigravityMcpService/common/mcpIcon": {
+    "mcpIconLabel": "Antigravity MCP 编辑器页面使用的 MCP 图标。"
+  },
+  "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution": {
+    "finishOnboarding": "完成入门引导以开始使用 IDE。",
+    "resetOnboarding": "重置入门引导",
+    "IDE": "{0}",
+    "resetOnboardingDescription": "重新显示欢迎屏幕。",
+    "resetPostOnboarding": "重置引导后设置",
+    "resetPostOnboardingDescription": "重置引导后设置状态。",
+    "resetManagerOnboarding": "重置管理器引导",
+    "resetManagerOnboardingDescription": "重置管理器引导状态。"
+  },
+  "vs/workbench/contrib/antigravityOnboarding/browser/welcome": {
+    "antigravityWelcome.getStarted": "开始使用",
+    "antigravityWelcome.title": "欢迎使用 {0}"
+  },
+  "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution": {
+    "extension.invalid.name": "扩展“{0}”无法注册具有无效名称“{1}”的插件。",
+    "extension.missing.path": "扩展“{0}”无法注册缺少路径的插件“{1}”。",
+    "extension.invalid.path": "扩展“{0}”插件“{1}”的路径解析到了扩展目录之外。",
+    "extension.not.directory": "扩展“{0}”插件“{1}”的路径不是一个目录。",
+    "extension.copy.failed": "从扩展“{1}”安装插件“{0}”失败: {2}"
+  },
+  "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration": {
+    "antigravityPlugins.schema.description": "为 Antigravity 智能体提供插件。安装扩展时，插件将被复制到 ~/.gemini/<ideName>/plugins/ 目录。",
+    "antigravityPlugins.property.name": "插件的唯一标识符。在当前扩展中必须唯一，存储时将加上扩展 ID 作为前缀。",
+    "antigravityPlugins.property.path": "插件文件夹在扩展根目录中的相对路径。",
+    "antigravityPlugins.property.description": "(可选) 关于此插件功能的可读说明。",
+    "antigravityPlugins.schema.markdownDescription": "为 Antigravity 智能体提供插件。安装扩展时，每个插件文件夹将被复制到 `~/.gemini/<ideName>/plugins/<extensionId>.<pluginName>/`。\n\n**预期的插件文件夹结构:**\n\n```\nplugins/my-plugin/\n  skills/             # 智能体技能\n    my-skill/\n      SKILL.md\n  mcp_config.json     # MCP 服务器定义(可选)\n```\n\n卸载扩展时，插件文件夹将自动移除。"
+  },
+  "vs/workbench/contrib/antigravityRerenderAlerts/browser/antigravityRerenderAlerts.contribution": {
+    "toggleRerenderAlerts": "切换重渲染频率警报"
+  },
+  "vs/workbench/contrib/antigravitySidePanelFocus/browser/antigravitySidePanelFocus.contribution": {
+    "toggleChatFocus": "打开智能体对话"
+  },
+  "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution": {
+    "antigravitySettingsError": "打开 Antigravity 设置失败: {0}",
+    "openAntigravitySettingsWithId": "按设置 ID 打开 {0} 设置页面",
+    "showBrowserAllowlist": "显示浏览器允许列表",
+    "openAntigravitySettings": "打开 {0} 用户设置",
+    "openIssueReporter": "打开问题报告程序"
+  },
+  "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettings.contribution": {
+    "antigravityTabSettings": "Antigravity Tab 设置",
+    "antigravityTabSettingsText": "Tab 设置",
+    "antigravityTabSettingsTooltip": "打开 Antigravity Tab 设置"
+  },
+  "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettingsPanel": {
+    "openQuickSettingsPanel": "快速设置面板",
+    "IDE": "{0}",
+    "openQuickSettingsPanelDescription": "打开 {0} 快速设置面板。"
+  },
+  "vs/workbench/contrib/antigravityStatusBarSettings/browser/tabs/keybindingTab": {
+    "reset all": "重置为默认快捷键",
+    "noKeybinding": "无快捷键"
+  },
+  "vs/workbench/contrib/authentication/browser/actions/manageAccountsAction": {
+    "pickAccount": "选择要管理的账户",
+    "noActiveAccounts": "当前没有活跃账户。",
+    "manageAccount": "管理“{0}”",
+    "selectAction": "选择一个操作",
+    "manageTrustedExtensions": "管理受信任的扩展",
+    "signOut": "注销",
+    "manageAccounts": "管理账户",
+    "accounts": "账户"
+  },
+  "vs/workbench/contrib/authentication/browser/actions/manageTrustedExtensionsForAccountAction": {
+    "viewExtensionDetails": "查看扩展详细信息"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatAccessibilityHelp": {
+    "chat.attachments.removal": "要移除已附加的上下文，请聚焦到一个附件并按 Delete 或 Backspace。",
+    "workbench.action.chat.focusLastFocusedItem": "要返回上次聚焦的对话回复，请调用“聚焦上次聚焦的对话回复”命令{0}。",
+    "workbench.action.chat.nextUserPrompt": "要导航到对话中的下一条用户提示词，请调用“下一条用户提示词”命令{0}。",
+    "workbench.action.chat.previousUserPrompt": "要导航到对话中的上一条用户提示词，请调用“上一条用户提示词”命令{0}。",
+    "chat.showHiddenTerminals": "如果有任何隐藏的对话终端，可以调用“查看隐藏的对话终端”命令{0}来查看它们。",
+    "chat.focusMostRecentTerminal": "要聚焦最近执行工具的对话终端，请调用“聚焦最近的对话终端”命令{0}。",
+    "chat.focusMostRecentTerminalOutput": "要聚焦最近对话终端工具的输出，请调用“聚焦最近的对话终端输出”命令{0}。"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatActions": {
+    "chat.sessionsOrientation": "会话布局方向",
+    "actions.interactiveSession.focusLastFocused": "聚焦上次聚焦的对话列表项",
+    "chat.editToolApproval.description": "编辑/管理 AI 对话智能体的工具批准和确认首选项。",
+    "chat.toggleChatViewSessions.label": "显示会话列表",
+    "chat.toggleChatViewTitle.label": "显示对话标题",
+    "chat.sessionsOrientation.auto": "自动",
+    "chat.sessionsOrientation.stacked": "堆叠",
+    "chat.sessionsOrientation.sideBySide": "并排",
+    "chat.toggleChatViewWelcome.label": "显示欢迎界面"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatAgentRecommendationActions": {
+    "chat.installRecommendation": "新建 {0}"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatCloseNotification": {
+    "chat.closeWithActiveResponse": "有一个对话会话正在进行中，它将在后台继续运行。",
+    "chat.openAgentSessions": "打开智能体会话"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatContext": {
+    "terminal": "终端"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatContinueInAction": {
+    "continueChatInSession": "在...中继续对话",
+    "chat.learnMore": "了解更多",
+    "continueSessionIn": "在 {0} 中继续",
+    "continueIn": "继续位置",
+    "continueInEllipsis": "在...中继续"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatCopyActions": {
+    "chat.copyKatexMathSource.label": "复制数学公式源码"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatElicitationActions": {
+    "chat.acceptElicitation": "接受请求"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatExecuteActions": {
+    "sendToAgent": "发送给智能体",
+    "interactive.openChatSessionPrimaryPicker.label": "打开选择器"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatNewActions": {
+    "chat.newEdits.label": "新建对话",
+    "chat.newChat.label": "新建对话",
+    "chat.goBack": "返回",
+    "chat.undoEdit.label": "撤消上次请求",
+    "chat.redoEdit.label": "重做上次请求",
+    "chat.redoEdit.label2": "重做",
+    "chat.redoEdit.tooltip": "重新应用已放弃的工作区更改和对话"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatPromptNavigationActions": {
+    "interactive.nextUserPrompt.label": "下一条用户提示词",
+    "interactive.previousUserPrompt.label": "上一条用户提示词"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatSessionActions": {
+    "chatSessions.toggleViewLocation.label": "合并会话视图"
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatToolActions": {
+    "chat.tools.placeholder.agent": "选择此自定义智能体的可用工具",
+    "chat.tools.description.agent": "所选工具由“{0}”自定义智能体配置。对工具的更改也将应用到该自定义智能体文件。",
+    "chat.tools.placeholder.readOnlyAgent": "选择此自定义智能体的可用工具",
+    "chat.tools.description.readOnlyAgent": "所选工具由“{0}”自定义智能体配置。对工具的更改仅用于当前会话，不会修改“{0}”自定义智能体。",
+    "chat.tools.description.global": "所选工具将全局应用到所有使用默认智能体的对话会话。",
+    "chat.skip": "跳过"
+  },
+  "vs/workbench/contrib/chat/browser/agentSessions/agentSessions.contribution": {
+    "agentSessions.view.label": "智能体",
+    "filterAgentSessions": "筛选智能体会话"
+  },
+  "vs/workbench/contrib/chat/browser/agentSessions/agentSessions": {
+    "chat.session.providerLabel.local": "本地",
+    "chat.session.providerLabel.background": "后台",
+    "chat.session.providerLabel.cloud": "云端",
+    "agentSessionReadIndicatorForeground": "智能体会话中已读指示器的前景颜色。"
+  },
+  "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions": {
+    "archiveSession": "归档包含待定编辑的对话?",
+    "archiveSessionDescription": "你在此对话会话中有待定更改。",
+    "chat.openSessionInEditorGroup.label": "作为编辑器打开",
+    "chat.openSessionInNewEditorGroup.label": "在侧边打开",
+    "chat.openSessionInNewWindow.label": "在新窗口中打开",
+    "archive": "归档",
+    "unarchive": "取消归档",
+    "markUnread": "标记为未读",
+    "markRead": "标记为已读",
+    "refresh": "刷新智能体会话",
+    "find": "查找智能体会话",
+    "showAgentSessionsSidebar": "显示智能体会话侧边栏",
+    "hideAgentSessionsSidebar": "隐藏智能体会话侧边栏"
+  },
+  "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsFilter": {
+    "chatSessionStatus.completed": "已完成",
+    "chatSessionStatus.inProgress": "进行中",
+    "chatSessionStatus.failed": "已失败",
+    "agentSessions.filter.archived": "已归档",
+    "agentSessions.filter.read": "已读",
+    "agentSessions.filter.reset": "重置"
+  },
+  "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsView": {
+    "agentSessions.refreshing": "正在刷新智能体会话...",
+    "agentSessions.newSession": "新建会话",
+    "agentSessions.newSessionAriaLabel": "新建会话",
+    "newChatSessionDefault": "新建本地会话",
+    "newBackgroundSession": "新建后台会话",
+    "newCloudSession": "新建云端会话",
+    "newChatSessionFromProvider": "新建 {0}"
+  },
+  "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsViewer": {
+    "diffFile": "1 个文件",
+    "diffFiles": "{0} 个文件",
+    "chat.session.status.inProgress": "正在处理...",
+    "chat.session.status.failedAfter": "在 {0} 后失败。",
+    "chat.session.status.completedAfter": "耗时 {0} 完成。",
+    "chat.session.status.failed": "已失败",
+    "chat.session.status.completed": "已完成",
+    "agentSessions": "智能体会话",
+    "agentSessions.dragLabel": "{0} 个智能体会话"
+  },
+  "vs/workbench/contrib/chat/browser/attachments/implicitContextAttachment": {
+    "openFile": "当前文件上下文"
+  },
+  "vs/workbench/contrib/chat/browser/chat.contribution": {
+    "chat.tools.fetchPage.approvedUrls": "控制由对话工具请求时哪些 URL 会自动获得批准。键为 URL 模式，值可为 `true`（同时批准请求和响应）、`false`（拒绝），或包含 `approveRequest` 和 `approveResponse` 属性的对象以实现精细控制。\n\n示例:\n- `\"https://example.com\": true` - 批准向 example.com 发出的所有请求\n- `\"https://*.example.com\": true` - 批准向 example.com 任何子域发出的所有请求\n- `\"https://example.com/api/*\": { \"approveRequest\": true, \"approveResponse\": false }` - 批准向 example.com/api 路径发出请求但不自动批准响应",
+    "chat.tools.eligibleForAutoApproval": "控制哪些工具符合自动批准的条件。设为 'false' 的工具将始终弹出确认提示，且永不提供自动批准选项。默认行为（或设为 'true'）可能会使该工具提供自动批准选项。",
+    "chat.suspendThrottling": "控制当对话请求正在进行时是否暂停后台节流，使对话会话即使在窗口失去焦点时也能继续运行。",
+    "chat.welcome.enabled": "对话为空时显示欢迎横幅。",
+    "chat.viewSessions.enabled": "在对话为空时或对话视图足够宽时在侧边显示对话智能体会话。",
+    "chat.viewSessions.orientation.auto": "根据可用空间自动确定方向。",
+    "chat.viewSessions.orientation.stacked": "除非有可见的对话会话，否则垂直堆叠显示会话。",
+    "chat.viewSessions.orientation.sideBySide": "空间充足时并排显示会话。",
+    "chat.viewSessions.orientation": "控制在对话旁显示对话智能体会话视图时的布局方向。",
+    "chat.viewTitle.enabled": "在对话视图中的对话上方显示对话标题。",
+    "chat.notifyWindowOnResponseReceived": "控制当窗口失去焦点时收到对话响应是否向用户显示操作系统通知（包括窗口角标与通知弹窗）。",
+    "chat.codeBlock.showProgressAnimation.description": "应用编辑时，在代码块药丸标签中显示进度动画。如果禁用，则改为显示进度百分比。",
+    "chat.statusWidget.sku.free": "为免费层用户显示状态小组件。",
+    "chat.statusWidget.sku.anonymous": "为匿名用户显示状态小组件。",
+    "chat.statusWidget.enabled.description": "控制在超出配额时，哪些用户类型将在新对话会话中看到状态小组件。",
+    "chat.mcp.gallery.enabled": "启用模型上下文协议 (MCP) 服务器的默认市场。",
+    "chat.mode.config.locations.deprecated": "此设置已弃用，将在未来版本中移除。对话模式现称为自定义智能体，位于 `.github/agents` 中",
+    "chat.useNestedAgentMd.title": "使用嵌套的 AGENTS.MD 文件",
+    "chat.useNestedAgentMd.description": "控制是否在所有对话请求中列出工作区内发现的嵌套 `AGENTS.MD` 文件中的指令。如果 `read` 工具可用，语言模型可按需加载这些技能。",
+    "chat.useClaudeSkills.title": "使用 Claude 技能",
+    "chat.useClaudeSkills.description": "控制是否在所有对话请求中列出工作区和用户主目录下 `.claude/skills` 中发现的 Claude 技能。如果 `read` 工具可用，语言模型可按需加载这些技能。",
+    "chat.tools.todos.showWidget": "控制是否在对话输入框上方显示待办事项列表小组件。启用后，该小组件会显示智能体创建的待办事项并随进度更新。",
+    "chat.todoListTool.descriptionField": "启用后，待办事项将包含用于实现上下文的详细描述。这会提供更多信息，但会消耗额外 token 且可能减慢响应速度。",
+    "chat.agent.thinking.generateTitles": "控制是否使用 LLM 为思考部分生成摘要标题。",
+    "chat.agent.thinking.collapsedTools.off": "单独显示工具调用，不折叠到思考部分中。",
+    "chat.agent.thinking.collapsedTools.withThinking": "存在思考过程时将工具调用折叠到思考部分中。",
+    "chat.agent.thinking.collapsedTools.always": "即使没有思考过程也始终折叠工具调用。",
+    "chat.agent.thinking.collapsedTools": "控制工具调用相对于思考部分的显示方式。",
+    "chat.restoreLastPanelSession": "控制重启后是否在面板中恢复上次会话。",
+    "chat.exitAfterDelegation": "控制将请求委派给其他会话后，对话面板是否自动退出。",
+    "chat.extensionUnification.enabled": "启用 GitHub Copilot 扩展的统一。启用后，所有 GitHub Copilot 功能均由 GitHub Copilot Chat 扩展提供；禁用后，GitHub Copilot 和 GitHub Copilot Chat 扩展将独立运行。",
+    "chat.subagentTool.customAgents": "runSubagent 工具是否能够使用自定义智能体。启用后，该工具可以接收自定义智能体的名称，但必须提供智能体的精确名称。",
+    "chat.toolReferenceName.description": "{0} - {1}"
+  },
+  "vs/workbench/contrib/chat/browser/chatAccessibilityProvider": {
+    "toolPostApprovalTitle": "批准工具结果",
+    "toolInvocationsHintDetails": "详细信息: {0}"
+  },
+  "vs/workbench/contrib/chat/browser/chatAccessibilityService": {
+    "chatTitle": "对话: {0}",
+    "chat.untitledChat": "无标题对话",
+    "notificationDetail": "收到新的对话回复。"
+  },
+  "vs/workbench/contrib/chat/browser/chatAttachmentWidgets": {
+    "chat.terminalCommand": "终端命令，{0}",
+    "chat.terminalCommandHoverCommandTitleExit": "命令: {0}，退出代码: {1}",
+    "chat.terminalCommandHoverCommandTitle": "命令",
+    "chat.terminalCommandHoverOutputTitle": "输出:",
+    "chat.terminalCommandHoverHint": "单击以在终端中聚焦此命令。"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/chatAnonymousRateLimitedPart": {
+    "enableMoreAIFeatures": "启用更多 AI 功能"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/chatConfirmationWidget": {
+    "chatTitle": "对话: {0}",
+    "chat.untitledChat": "无标题对话"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/chatMarkdownContentPart": {
+    "chat.codeblock.applyingEdits": "正在应用编辑",
+    "chat.codeblock.edited": "已编辑"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/chatMcpServersInteractionContentPart": {
+    "mcp.skip.link": "跳过?",
+    "mcp.working.mcp": "正在激活 MCP 扩展...",
+    "mcp.starting.servers": "正在启动 MCP 服务器 {0}..."
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/chatMultiDiffContentPart": {
+    "chatMultiDiff.openAllChanges": "打开更改"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/chatProgressContentPart": {
+    "chat.autoapprove.setting": "已由 {0} 自动批准",
+    "chat.autoapprove.lmServicePerTool.session": "已为此会话自动批准",
+    "chat.autoapprove.lmServicePerTool.workspace": "已为此工作区自动批准",
+    "chat.autoapprove.lmServicePerTool.profile": "已为此配置文件自动批准",
+    "edit": "编辑",
+    "toolCallUnresponsive": "正在等待工具“{0}”响应..."
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/chatSuggestNextWidget": {
+    "chat.currentMode": "当前模式",
+    "chat.proceedFrom": "从 {0} 继续",
+    "chat.suggestNext.item": "{0}",
+    "chat.suggestNext.moreOptions": "{0} 的更多选项",
+    "continueIn": "在 {0} 中继续"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/chatThinkingContentPart": {
+    "chat.thinking.finished.withTools": "已完成思考并调用了 {0} 个工具{1}",
+    "chat.thinking.finished": "已完成思考"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/chatTodoListWidget": {
+    "chatTodoList": "对话待办事项列表",
+    "chat.todoList.clearButton.disabled": "任务进行中无法清除待办事项",
+    "chat.todoList.collapseButton": "折叠待办事项",
+    "chat.todoList.expandButton": "展开待办事项",
+    "chat.todoList.titleWithCount": "待办事项 ({0}/{1})",
+    "chat.todoList.currentTask": "{0} ({1}/{2})"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/chatToolOutputContentSubPart": {
+    "chat.saveResources.error": "保存 {0} 失败: {1}",
+    "chat.saveResources.progress": "正在保存资源...",
+    "chat.saveResources.reveal": "已将资源保存到 {0}",
+    "chat.saveResources.title": "选择要保存资源的文件夹",
+    "chat.saveResources": "另存为..."
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/toolInvocationParts/abstractToolConfirmationSubPart": {
+    "skip": "跳过"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/toolInvocationParts/chatInputOutputMarkdownProgressPart": {
+    "chat.autoapprove.setting": "已由 {0} 自动批准",
+    "chat.autoapprove.lmServicePerTool.session": "已为此会话自动批准",
+    "chat.autoapprove.lmServicePerTool.workspace": "已为此工作区自动批准",
+    "chat.autoapprove.lmServicePerTool.profile": "已为此配置文件自动批准",
+    "edit": "编辑"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/toolInvocationParts/chatTerminalToolConfirmationSubPart": {
+    "sessionApproval": "此会话中的所有命令都将自动批准",
+    "sessionApproval.disable": "禁用",
+    "tool.allow": "允许",
+    "tool.skip": "跳过"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/toolInvocationParts/chatTerminalToolProgressPart": {
+    "terminalToolCommand": "{0}",
+    "chatTerminalOutputAriaLabel": "{0} 的终端输出",
+    "chatTerminalOutputAccessibleViewHeader": "命令: {0}",
+    "chat.terminalOutputEmpty": "该命令未产生任何输出。",
+    "chatTerminalOutputUnavailable": "命令输出已不再可用。",
+    "chatTerminalOutputTruncated": "输出已截断。",
+    "chat.terminalOutputTerminalMissing": "终端已不再可用。",
+    "chat.terminalOutputCommandMissing": "命令信息不可用。",
+    "showTerminalOutput": "显示输出",
+    "hideTerminalOutput": "隐藏输出",
+    "showTerminal": "显示并聚焦终端",
+    "focusTerminal": "聚焦终端"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/toolInvocationParts/chatToolConfirmationSubPart": {
+    "allowReview": "允许并审核",
+    "allowSkip": "允许并跳过结果审核"
+  },
+  "vs/workbench/contrib/chat/browser/chatContentParts/toolInvocationParts/chatToolPostExecuteConfirmationPart": {
+    "allow": "允许",
+    "skip.post": "跳过结果",
+    "approveToolResult": "批准工具结果",
+    "noResults": "没有可显示的结果",
+    "noDisplayableResults": "没有可显示的结果"
+  },
+  "vs/workbench/contrib/chat/browser/chatContext.contribution": {
+    "chatContextExtPoint": "向对话小组件贡献对话上下文集成。",
+    "chatContextExtPoint.id": "此项目的唯一标识符。",
+    "chatContextExtPoint.icon": "与此对话上下文项关联的图标。",
+    "chatContextExtPoint.title": "用于菜单显示的友好名称。"
+  },
+  "vs/workbench/contrib/chat/browser/chatEditing/chatEditingActions": {
+    "chatEditing.allChanges.title": "所有会话更改",
+    "chatEditing.viewAllSessionChanges": "查看所有更改"
+  },
+  "vs/workbench/contrib/chat/browser/chatEditing/chatEditingEditorActions": {
+    "acceptHunkShort": "保留",
+    "undoShort": "撤消"
+  },
+  "vs/workbench/contrib/chat/browser/chatEditing/chatEditingEditorContextKeys": {
+    "chat.isCurrentlyBeingModified": "当前编辑器正在被修改",
+    "chat.ctxCursorInChangeRange": "光标位于对话编辑所做的更改范围内。"
+  },
+  "vs/workbench/contrib/chat/browser/chatEditor": {
+    "chatEditor.loadingSession": "正在加载..."
+  },
+  "vs/workbench/contrib/chat/browser/chatInlineAnchorWidget": {
+    "chat.inlineAnchor.ariaLabel.line": "{0} 第 {1} 行",
+    "chat.inlineAnchor.ariaLabel.range": "{0} 第 {1} 至 {2} 行"
+  },
+  "vs/workbench/contrib/chat/browser/chatInputPart": {
+    "chatInput.model": "，{0}。",
+    "chatInput.mode.custom": "({0})，{1}",
+    "chatEditingSession.oneFile.2": "1 个文件准备合并",
+    "chatEditingSession.manyFiles.2": "{0} 个文件准备合并",
+    "chatEditingSession.allChanges": "工作树更改"
+  },
+  "vs/workbench/contrib/chat/browser/chatManagement/chatManagement.contribution": {
+    "chatManagementEditor": "对话管理编辑器",
+    "modelsManagementEditor": "模型管理编辑器",
+    "openAiManagement": "管理语言模型",
+    "models.clearResults": "清除模型搜索结果"
+  },
+  "vs/workbench/contrib/chat/browser/chatManagement/chatManagementEditor": {
+    "chatManagementSashBorder": "对话管理编辑器分隔栏边框颜色。",
+    "plan.usage": "用量",
+    "plan.models": "模型",
+    "sectionsListAriaLabel": "分节",
+    "plan.copilot": "Copilot",
+    "plan.free": "免费版",
+    "plan.upgradeToProPlus": "升级到 Copilot Pro+",
+    "plan.upgradeToPro": "升级到 Copilot Pro",
+    "upgradeToCopilotPro": "升级到 Copilot Pro",
+    "enableAIFeatures": "使用 AI 功能",
+    "enableMoreAIFeatures": "启用更多 AI 功能",
+    "enableCopilotButton": "启用 AI 功能",
+    "signInToUseAIFeatures": "登录以使用 AI 功能",
+    "plan.proName": "Copilot Pro",
+    "plan.proPlusName": "Copilot Pro+",
+    "plan.businessName": "Copilot Business",
+    "plan.enterpriseName": "Copilot Enterprise",
+    "plan.freeName": "Copilot 免费版"
+  },
+  "vs/workbench/contrib/chat/browser/chatManagement/chatManagementEditorInput": {
+    "aiManagementEditorLabelIcon": "AI 管理编辑器标签的图标。",
+    "modelsManagementEditorLabelIcon": "模型管理编辑器标签的图标。",
+    "aiManagementEditorInputName": "管理 Copilot",
+    "modelsManagementEditorInputName": "语言模型"
+  },
+  "vs/workbench/contrib/chat/browser/chatManagement/chatModelsViewModel": {
+    "visible": "可见",
+    "hidden": "已隐藏"
+  },
+  "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget": {
+    "models.cost": "倍率",
+    "models.contextSize": "上下文大小",
+    "models.input": "输入",
+    "models.output": "输出",
+    "models.capabilities": "能力",
+    "models.toolCalling": "工具",
+    "models.vision": "视觉",
+    "models.agentMode": "智能体模式",
+    "filter": "筛选",
+    "groupByTooltip": "按 {0} 分组",
+    "filterByProvider": "按 {0} 筛选",
+    "filterByCapability": "按 {0} 筛选",
+    "filterByVisible": "按 {0} 筛选",
+    "filter.visible": "可见",
+    "filter.hidden": "已隐藏",
+    "capability.tools": "工具",
+    "capability.vision": "视觉",
+    "capability.agent": "智能体模式",
+    "groupBy.provider": "提供商",
+    "groupBy.visibility": "可见性",
+    "groupBy": "分组方式",
+    "expand": "展开",
+    "collapse": "折叠",
+    "models.hide": "隐藏",
+    "models.show": "显示",
+    "models.visible": "在对话模型选择器中隐藏",
+    "models.hidden": "在对话模型选择器中显示",
+    "models.userSelectable": "此模型在对话模型选择器中已隐藏",
+    "multiplier.tooltip": "每条对话消息将按 {0} 计入你的高级模型请求配额",
+    "models.tools": "工具",
+    "models.manageProvider": "管理 {0}...",
+    "Search.FullTextSearchPlaceholder": "键入以搜索...",
+    "clearSearch": "清除搜索",
+    "collapseAll": "全部折叠",
+    "models.enableModelProvider": "添加模型...",
+    "modelName": "名称",
+    "provider": "提供商",
+    "tokenLimits": "上下文大小",
+    "capabilities": "能力",
+    "cost": "倍率",
+    "vendor.ariaLabel": "{0} 模型",
+    "visible.ariaLabel": "可见模型",
+    "hidden.ariaLabel": "隐藏模型",
+    "model.name": "来自 {1} 的 {0}",
+    "model.contextSize": "上下文大小: {0} 输入 token 和 {1} 输出 token",
+    "model.capabilities": "能力: {0}",
+    "model.visible": "此模型在对话模型选择器中可见",
+    "model.hidden": "此模型在对话模型选择器中已隐藏",
+    "modelsTable.ariaLabel": "语言模型"
+  },
+  "vs/workbench/contrib/chat/browser/chatManagement/chatUsageWidget": {
+    "completionsLabel": "内联建议",
+    "chatsLabel": "对话消息",
+    "plan.inlineSuggestions": "内联建议",
+    "plan.chatMessages": "对话消息",
+    "plan.premiumRequests": "高级请求",
+    "plan.additionalPaidEnabled": "已启用额外付费高级请求。",
+    "plan.allowanceResets": "配额将于 {0} 重置。",
+    "plan.included": "已包含",
+    "quotaLimited": "受限"
+  },
+  "vs/workbench/contrib/chat/browser/chatQuick": {
+    "termsDisclaimer": "继续使用 {0} Copilot，即表示你同意 {1} 的[条款]({2})和[隐私声明]({3})"
+  },
+  "vs/workbench/contrib/chat/browser/chatResponseAccessibleView": {
+    "toolPostApprovalA11yView": "批准 {0} 的结果? 结果: "
+  },
+  "vs/workbench/contrib/chat/browser/chatSessions.contribution": {
+    "chatSessionsExtPoint.icon": "对话会话编辑器标签页的图标标识符 (codicon ID)，例如 \"$(github)\" 或 \"$(cloud)\"。",
+    "icon.light": "浅色主题使用的图标路径",
+    "icon.dark": "深色主题使用的图标路径",
+    "chatSessionsExtPoint.order": "此项应显示的排列顺序。",
+    "chatSessionsExtPoint.alternativeIds": "用于向后兼容的备用标识符。",
+    "chatSessionsExtPoint.welcomeTitle": "在对话欢迎视图中为此会话类型显示的标题文本。",
+    "chatSessionsExtPoint.welcomeMessage": "在对话欢迎视图中为此会话类型显示的消息文本 (支持 Markdown)。",
+    "chatSessionsExtPoint.welcomeTips": "在对话欢迎视图中为此会话类型显示的提示文本 (支持 Markdown 和主题图标)。",
+    "chatSessionsExtPoint.inputPlaceholder": "在此会话类型的对话输入框中显示的占位符文本。",
+    "chatSessionsExtPoint.supportsMCPAttachments": "此对话会话是否支持附加 MCP 资源。",
+    "chatSessionsExtPoint.supportsImageAttachments": "此对话会话是否支持附加图像。",
+    "chatSessionsExtPoint.supportsSearchResultAttachments": "此对话会话是否支持附加搜索结果。",
+    "chatSessionsExtPoint.supportsInstructionAttachments": "此对话会话是否支持附加指令。",
+    "chatSessionsExtPoint.supportsSourceControlAttachments": "此对话会话是否支持附加源代码管理更改。",
+    "chatSessionsExtPoint.supportsProblemAttachments": "此对话会话是否支持附加问题。",
+    "chatSessionsExtPoint.supportsSymbolAttachments": "此对话会话是否支持附加符号。",
+    "chatCommandsDescription": "此对话会话可用的斜杠命令，用户可使用 `/` 调用。",
+    "chatCommand": "界面中引用此命令的简短名称，例如用于修复问题或解释代码的 `fix` 或 `explain`。名称在此参与者提供的命令中必须唯一。",
+    "chatCommandDescription": "此命令的说明。",
+    "chatCommandWhen": "必须为 true 才能启用此命令的条件。",
+    "chatSessionsExtPoint.canDelegate": "是否支持委派。默认为 false。请注意，启用此项为实验性功能，并非所有情况都会生效。",
+    "interactiveSession.chatSessionSubMenuTitle": "创建对话会话",
+    "chatEditorContributionName": "{0}",
+    "chat.sessions.description.waitingForConfirmation": "正在等待确认: {0}",
+    "chat.sessions.description.thinking": "正在思考...",
+    "interactiveSession.openSessionWithPrompt": "带提示词新建 {0}",
+    "interactiveSession.openNewSessionSidebar": "新建 {0}"
+  },
+  "vs/workbench/contrib/chat/browser/chatSessions/chatSessionPickerActionItem": {
+    "chat.sessionPicker.label": "选择选项"
+  },
+  "vs/workbench/contrib/chat/browser/chatSessions/view/chatSessionsView": {
+    "chat.agent.sessions.title": "智能体会话",
+    "chat.agent.sessions": "智能体会话"
+  },
+  "vs/workbench/contrib/chat/browser/chatSessions/view/sessionsTreeRenderer": {
+    "chat.sessions.groupNode.single": "1 个会话",
+    "chat.sessions.groupNode.multiple": "{0} 个会话",
+    "chat.sessions.lastActivity": "上次活动: {0}",
+    "chat.sessions.archivedSessions": "历史记录"
+  },
+  "vs/workbench/contrib/chat/browser/chatSessions/view/sessionsViewPane": {
+    "chatSession.selectOption": "更多..."
+  },
+  "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions": {
+    "setupErrorDialog": "对话设置失败。是否重试?",
+    "retry": "重试",
+    "explain": "解释",
+    "fix": "修复",
+    "review": "代码审查",
+    "generateDocs": "生成文档",
+    "generateTests": "生成测试",
+    "restartExtensionHost.reason.enable": "正在启用 AI 功能",
+    "restartExtensionHost.reason.disable": "正在禁用 AI 功能",
+    "triggerChatSetup": "免费使用 Copilot AI 功能...",
+    "forceSignIn": "登录以使用 AI 功能",
+    "triggerChatSetupFromAccounts": "登录以使用 AI 功能...",
+    "managePlan": "升级到 GitHub Copilot Pro",
+    "chat.category": "对话",
+    "manageOverages": "管理 GitHub Copilot 超额用量",
+    "hideChatSetup": "了解如何隐藏 AI 功能"
+  },
+  "vs/workbench/contrib/chat/browser/chatSetup/chatSetupController": {
+    "setupChatProgress": "正在准备对话...",
+    "unknownSignInError": "登录到 {0} 失败。是否重试?",
+    "unknownSignInErrorDetail": "你必须登录才能使用 AI 功能。",
+    "retry": "重试",
+    "unknownSetupError": "设置对话时出错。是否重试?",
+    "enterpriseInstance": "你的 {0} 实例地址是什么?",
+    "enterpriseInstancePlaceholder": "例如 \"octocat\" 或 \"https://octocat.ghe.com\"...",
+    "willResolveTo": "将解析为 {0}",
+    "invalidEnterpriseInstance": "必须输入有效的 {0} 实例 (例如 \"octocat\" 或 \"https://octocat.ghe.com\")"
+  },
+  "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders": {
+    "setupToolDisplayName": "新建工作区",
+    "setupToolsDescription": "在 VS Code 中搭建新工作区脚手架",
+    "settingUpCopilotNeeded": "需要配置 GitHub Copilot 并登录才能使用对话。",
+    "trustNeeded": "需要信任此工作区才能使用对话。",
+    "waitingChat": "正在准备对话...",
+    "copilotUnavailableWarning": "未能获取响应。请重试。",
+    "waitingChat2": "对话即将就绪...",
+    "chatTookLongWarningAnonymous": "对话准备时间过长。请确保已安装并启用扩展 `{0}`。",
+    "chatTookLongWarning": "对话准备时间过长。请确保你已登录 {0}，且已安装并启用扩展 `{1}`。",
+    "setupChatSignIn2": "正在登录 {0}...",
+    "installingChat": "正在准备对话...",
+    "chatSetupError": "对话设置失败。",
+    "generate": "生成",
+    "modify": "修改",
+    "fix": "修复",
+    "explain": "解释",
+    "vscodeAgentDescription": "询问有关 VS Code 的问题",
+    "workspaceAgentDescription": "询问有关你的工作区的问题",
+    "terminalAgentDescription": "询问如何在终端中执行操作"
+  },
+  "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner": {
+    "chatWorkspaceTrust": "AI 功能目前仅在受信任的工作区中受支持。",
+    "continueWith": "使用 {0} 继续",
+    "setupAIButton": "使用 AI 功能",
+    "skipForNow": "暂时跳过",
+    "startUsing": "开始使用 AI 功能",
+    "enableMore": "启用更多 AI 功能",
+    "signIn": "登录以使用 AI 功能",
+    "settingsAnonymous": "继续操作即表示你同意 {0} 的[条款]({1})和[隐私声明]({2})。",
+    "settings": "继续操作即表示你同意 {0} 的[条款]({1})和[隐私声明]({2})。{3} Copilot 可能会显示[公共代码]({4})建议并使用你的数据以改进产品。你可随时更改这些[设置]({5})。"
+  },
+  "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard": {
+    "gaugeForeground": "仪表前景颜色。",
+    "gaugeBackground": "仪表背景颜色。",
+    "gaugeBorder": "仪表边框颜色。",
+    "gaugeWarningForeground": "仪表警告前景颜色。",
+    "gaugeWarningBackground": "仪表警告背景颜色。",
+    "gaugeErrorForeground": "仪表错误前景颜色。",
+    "gaugeErrorBackground": "仪表错误背景颜色。",
+    "usageTitle": "Copilot 用量",
+    "quotaLabel": "管理对话",
+    "quotaTooltip": "管理对话",
+    "completionsLabel": "内联建议",
+    "chatsLabel": "对话消息",
+    "premiumChatsLabel": "高级请求",
+    "limitQuota": "配额将于 {0} 重置。",
+    "upgradeToCopilotPro": "升级到 GitHub Copilot Pro",
+    "anonymousTitle": "Copilot 用量",
+    "quotaLimited": "受限",
+    "chatAgentSessionsTitle": "智能体会话",
+    "viewChatSessionsLabel": "查看智能体会话",
+    "viewChatSessionsTooltip": "查看智能体会话",
+    "inProgressChatSession": "$(loading~spin) {0} 正在进行中",
+    "inlineSuggestions": "内联建议",
+    "settingsLabel": "设置",
+    "settingsTooltip": "打开设置",
+    "modelLabel": "模型: {0}",
+    "selectModel": "选择模型",
+    "settings.snooze": "暂停提示",
+    "activeDescriptionAnonymous": "继续使用 {0} Copilot，即表示你同意 {1} 的[条款]({2})和[隐私声明]({3})",
+    "activateDescription": "设置 Copilot 以使用 AI 功能。",
+    "enableMoreDescription": "登录以启用更多 Copilot AI 功能。",
+    "enableDescription": "启用 Copilot 以使用 AI 功能。",
+    "signInDescription": "登录以使用 Copilot AI 功能。",
+    "enableAIFeatures": "使用 AI 功能",
+    "enableMoreAIFeatures": "启用更多 AI 功能",
+    "enableCopilotButton": "启用 AI 功能",
+    "signInToUseAIFeatures": "登录以使用 AI 功能",
+    "learnMore": "了解更多",
+    "enableAdditionalUsage": "管理付费高级请求",
+    "quotaUnlimited": "已包含",
+    "quotaDisplayWithOverage": "+{0} 次请求",
+    "quotaDisplay": "{0}%",
+    "additionalUsageEnabled": "已启用额外付费高级请求。",
+    "additionalUsageDisabled": "已禁用额外付费高级请求。",
+    "settings.codeCompletions.allFiles": "所有文件",
+    "settings.codeCompletions.language": "{0}",
+    "settings.nextEditSuggestions": "下次编辑建议",
+    "cancelSnooze": "取消暂停",
+    "completions.snooze5minutesTitle": "隐藏建议 5 分钟",
+    "completions.snooze5minutes": "隐藏内联建议 5 分钟",
+    "completions.remainingTime": "剩余",
+    "completions.snoozeTimeDescription": "内联建议将在剩余时间内隐藏",
+    "completions.plus5min": "+5 分钟",
+    "completions.snoozeAdditional5minutes": "再暂停 5 分钟",
+    "currentModel.description": "当前已选",
+    "selectModelFor": "为 {0} 选择模型"
+  },
+  "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry": {
+    "chatStatusAria": "Copilot 状态",
+    "finishSetup": "完成设置",
+    "copilotDisabledStatus": "Copilot 已禁用",
+    "chatSessionsInProgressStatus": "{0} 个智能体会话进行中",
+    "chatSessionInProgressStatus": "1 个智能体会话进行中",
+    "notSignedIn": "未登录",
+    "chatQuotaExceededStatus": "对话配额已用尽",
+    "completionsQuotaExceededStatus": "内联建议配额已用尽",
+    "chatAndCompletionsQuotaExceededStatus": "配额已用尽",
+    "completionsDisabledStatus": "内联建议已禁用",
+    "completionsSnoozedStatus": "内联建议已暂停",
+    "chatStatus": "Copilot 状态"
+  },
+  "vs/workbench/contrib/chat/browser/chatStatusWidget": {
+    "chat.anonymousRateLimited.message": "你已达到对话消息上限。免费试用 Copilot Pro。",
+    "chat.anonymousRateLimited.signIn": "登录",
+    "chat.anonymousRateLimited.signIn.ariaLabel": "{0} {1}",
+    "chat.freeQuotaExceeded.message": "你已达到对话消息上限。",
+    "chat.freeQuotaExceeded.upgrade": "升级",
+    "chat.freeQuotaExceeded.upgrade.ariaLabel": "{0} {1}"
+  },
+  "vs/workbench/contrib/chat/browser/chatViewPane": {
+    "recentSessions": "最近会话",
+    "allSessions": "所有会话",
+    "showAllSessions": "显示所有会话",
+    "showRecentSessions": "显示最近会话"
+  },
+  "vs/workbench/contrib/chat/browser/chatViewTitleControl": {
+    "chat": "对话",
+    "backgroundSession": "{0} 智能体会话",
+    "chatTitleWithPrefixCustom": "对话: {0}"
+  },
+  "vs/workbench/contrib/chat/browser/chatWidget": {
+    "chatWidget.promptFile.commandLabel": "{0}"
+  },
+  "vs/workbench/contrib/chat/browser/languageModelToolsConfirmationService": {
+    "runWithoutApproval": "无需批准",
+    "continueWithoutReviewingResults": "无需审核结果",
+    "allowSession": "在此会话中允许",
+    "allowSessionTooltip": "允许此工具在当前会话中无需确认直接运行。",
+    "allowWorkspace": "在此工作区中允许",
+    "allowWorkspaceTooltip": "允许此工具在当前工作区中无需确认直接运行。",
+    "allowGlobally": "始终允许",
+    "allowGloballyTooltip": "始终允许此工具无需确认直接运行。",
+    "allowServerSession": "在当前会话中允许来自 {0} 的工具",
+    "allowServerSessionTooltip": "允许此服务器中的所有工具在当前会话中无需确认直接运行。",
+    "allowServerWorkspace": "在当前工作区中允许来自 {0} 的工具",
+    "allowServerWorkspaceTooltip": "允许此服务器中的所有工具在当前工作区中无需确认直接运行。",
+    "allowServerGlobally": "始终允许来自 {0} 的工具",
+    "allowServerGloballyTooltip": "始终允许此服务器中的所有工具无需确认直接运行。",
+    "allowSessionPost": "在此会话中无需审核直接允许",
+    "allowSessionPostTooltip": "允许在当前会话中无需确认直接发送此工具的结果。",
+    "allowWorkspacePost": "在此工作区中无需审核直接允许",
+    "allowWorkspacePostTooltip": "允许在当前工作区中无需确认直接发送此工具的结果。",
+    "allowGloballyPost": "始终无需审核直接允许",
+    "allowGloballyPostTooltip": "始终允许无需确认直接发送此工具的结果。",
+    "allowServerSessionPost": "在当前会话中无需审核允许来自 {0} 的工具",
+    "allowServerSessionPostTooltip": "允许在当前会话中无需确认直接发送此服务器所有工具的结果。",
+    "allowServerWorkspacePost": "在当前工作区中无需审核允许来自 {0} 的工具",
+    "allowServerWorkspacePostTooltip": "允许在当前工作区中无需确认直接发送此服务器所有工具的结果。",
+    "allowServerGloballyPost": "始终无需审核允许来自 {0} 的工具",
+    "allowServerGloballyPostTooltip": "始终允许无需确认直接发送此服务器所有工具的结果。",
+    "continueWithoutReviewing": "无需审核任何工具结果直接继续",
+    "runToolsWithoutApproval": "无需批准运行任何工具",
+    "workspaceScope": "仅为此工作区配置",
+    "configureSessionToolApprovals": "配置会话工具批准规则",
+    "configureWorkspaceToolApprovals": "配置工作区工具批准规则",
+    "configureGlobalToolApprovals": "配置全局工具批准规则"
+  },
+  "vs/workbench/contrib/chat/browser/languageModelToolsService": {
+    "copilot.toolSet.vscode.description": "使用 VS Code 功能",
+    "copilot.toolSet.execute.description": "在你的计算机上执行代码和应用程序",
+    "copilot.toolSet.read.description": "读取工作区中的文件",
+    "defaultToolConfirmation.title": "允许执行工具?",
+    "defaultToolConfirmation.message": "运行工具“{0}”?",
+    "defaultToolConfirmation.disclaimer": "“{0}”的自动批准受到 {1} 的限制。"
+  },
+  "vs/workbench/contrib/chat/browser/modelPicker/modelPickerActionItem": {
+    "chat.modelPicker.auto": "自动",
+    "chat.morePremiumModels": "添加高级模型",
+    "chat.morePremiumModels.tooltip": "添加高级模型"
+  },
+  "vs/workbench/contrib/chat/browser/modelPicker/modePickerActionItem": {
+    "managedByOrganization": "由你的组织管理"
+  },
+  "vs/workbench/contrib/chat/browser/promptSyntax/chatModeActions": {
+    "configure.agent.prompts.placeholder": "选择要打开并在智能体选择器中配置可见性的自定义智能体",
+    "managedByOrganization": "由你的组织管理",
+    "configure-agents.short": "自定义智能体",
+    "select-agent": "配置自定义智能体...",
+    "configure-agents": "配置自定义智能体..."
+  },
+  "vs/workbench/contrib/chat/browser/promptSyntax/newPromptFileActions": {
+    "commands.new.agent.local.title": "新建自定义智能体..."
+  },
+  "vs/workbench/contrib/chat/browser/promptSyntax/pickers/askForPromptName": {
+    "askForAgentFileName.placeholder": "输入智能体文件名称",
+    "askForRenamedAgentFileName.placeholder": "输入新的智能体文件名称"
+  },
+  "vs/workbench/contrib/chat/browser/promptSyntax/pickers/askForPromptSourceFolder": {
+    "workbench.command.agent.create.location.placeholder": "选择要创建智能体文件的位置...",
+    "agent.move.location.placeholder": "选择要移动智能体文件到的位置...",
+    "agent.copy.location.placeholder": "选择要复制智能体文件到的位置...",
+    "commands.agent.create.ask-folder.empty.docs-label": "了解如何配置自定义智能体",
+    "commands.agent.create.ask-folder.empty.placeholder": "未找到智能体源文件夹。"
+  },
+  "vs/workbench/contrib/chat/browser/promptSyntax/pickers/promptFilePickers": {
+    "help.prompt": "显示有关提示文件的帮助",
+    "help.instructions": "显示有关指令文件的帮助",
+    "help.agent": "显示有关自定义智能体文件的帮助",
+    "commands.new-agentfile.select-dialog.label": "创建新的自定义智能体...",
+    "makeVisible": "已在对话视图智能体选择器中隐藏。单击以显示。",
+    "makeInvisible": "从智能体选择器中隐藏",
+    "separator.workspace": "工作区",
+    "separator.workspace-agent-instructions": "智能体指令",
+    "separator.extensions": "扩展",
+    "separator.user": "用户数据",
+    "hiddenLabelInfo": "{0} (已隐藏)",
+    "hiddenInAgentPicker": "已在对话视图智能体选择器中隐藏"
+  },
+  "vs/workbench/contrib/chat/browser/promptSyntax/promptUrlHandler": {
+    "confirmInstallAgent": "外部应用程序希望使用来自 URL 的内容创建一个自定义智能体。是否继续并选择目标文件夹和名称?"
+  },
+  "vs/workbench/contrib/chat/browser/promptSyntax/saveAsPromptFileActions": {
+    "promptfile.savePromptFile": "另存为提示文件",
+    "promptfile.savePromptFile.description": "另存为提示文件",
+    "promptfile.saveAgentFile": "另存为智能体文件",
+    "promptfile.saveAgentFile.description": "另存为智能体文件",
+    "promptfile.saveInstructionsFile": "另存为指令文件",
+    "promptfile.saveInstructionsFile.description": "另存为指令文件"
+  },
+  "vs/workbench/contrib/chat/browser/viewsWelcome/chatViewWelcomeController": {
+    "chatWidget.suggestedActions": "推荐操作",
+    "suggestedPromptAriaLabelWithDescription": "建议的提示词: {0}，{1}",
+    "editPromptFile": "编辑提示文件"
+  },
+  "vs/workbench/contrib/chat/common/chatContextKeys": {
+    "inChatTerminalToolOutput": "当焦点位于对话终端输出区域时为 true。",
+    "agentKind": "当前智能体的 'kind' 类型。",
+    "agentSupportsAttachments": "当对话智能体支持附件时为 true。",
+    "chatSessionHasModels": "当对话处于具有可显示 'models' 的贡献对话会话中时为 true。",
+    "chatSessionIsEmpty": "当当前对话会话没有请求时为 true。",
+    "chatEditingHasElicitationRequest": "当有挂起的对话交互引导请求时为 true。",
+    "chatHasAgents": "当对话有可用的自定义智能体时为 true。",
+    "chatAgentModeDisabledByPolicy": "当智能体模式被组织策略禁用时为 true。",
+    "chatIsCombinedSessionViewer": "当对话会话查看器使用新版合并样式时为 true。",
+    "agentSessionsViewerLimited": "对话视图中的智能体会话视图是否限制为仅显示最近会话。",
+    "agentSessionsViewerOrientation": "对话视图中智能体会话视图的布局方向。",
+    "agentSessionsViewerPosition": "对话视图中智能体会话视图的位置。",
+    "agentSessionType": "当前智能体会话项的类型。",
+    "agentSessionHasChanges": "当当前智能体会话项包含更改时为 true。",
+    "agentSessionIsArchived": "当智能体会话项已归档时为 true。",
+    "agentSessionIsRead": "当智能体会话项已读时为 true。",
+    "agentSessionIsActive": "当智能体会话当前处于活动状态(不可删除)时为 true。",
+    "chatIsKatexMathElement": "当聚焦于 KaTeX 数学公式元素时为 true。"
+  },
+  "vs/workbench/contrib/chat/common/chatEditingService": {
+    "chatMultidiff.autoGenerated": "对 {0} 个文件的更改"
+  },
+  "vs/workbench/contrib/chat/common/chatSessionStore": {
+    "newChat": "新建对话"
+  },
+  "vs/workbench/contrib/chat/common/chatUrlFetchingConfirmation": {
+    "delete": "删除",
+    "approveRequestTo": "允许向 {0} 发出请求",
+    "approveResponseFrom": "允许来自 {0} 的响应",
+    "moreOptions": "允许请求访问...",
+    "moreOptionsMultiple": "配置 URL 批准规则...",
+    "selectApproval": "选择要批准的 URL 模式",
+    "allowRequestsCheckbox": "无需确认即可发送请求",
+    "allowResponsesCheckbox": "无需确认即可允许响应",
+    "approveAll": "全部批准",
+    "denyAll": "全部拒绝",
+    "requests": "请求",
+    "responses": "响应",
+    "approves": "批准 {0}",
+    "noApprovals": "无批准项",
+    "moreOptionsManage": "更多选项...",
+    "openSettings": "打开设置"
+  },
+  "vs/workbench/contrib/chat/common/languageModels": {
+    "vscode.extension.contributes.languageModels.when": "必须在“管理模型”列表中显示此语言模型对话提供程序的条件。"
+  },
+  "vs/workbench/contrib/chat/common/languageModelToolsService": {
+    "toolResultDataPartA11y": "{1} 中的 {0} 二进制数据"
+  },
+  "vs/workbench/contrib/chat/common/promptSyntax/chatPromptFilesContribution": {
+    "chatContribution.schema.description": "为对话提示词提供 {0}。",
+    "chatContribution.property.name": "此文件的标识符。在此贡献点下，该标识符在扩展内必须唯一。",
+    "chatContribution.property.path": "相对于扩展根目录的文件路径。",
+    "chatContribution.property.description": "(可选) 此文件的说明。",
+    "extension.invalid.name": "扩展“{0}”无法注册名称“{2}”无效的 {1} 条目。",
+    "extension.missing.path": "扩展“{0}”无法注册缺少路径的 {1} 条目“{2}”。",
+    "extension.missing.description": "扩展“{0}”无法注册缺少说明的 {1} 条目“{2}”。",
+    "extension.invalid.path": "扩展“{0}”中 {1} 条目“{2}”的路径解析到了扩展目录之外。",
+    "extension.registration.failed": "注册 {0} 条目“{1}”失败: {2}"
+  },
+  "vs/workbench/contrib/chat/common/promptSyntax/computeAutomaticInstructions": {
+    "instruction.file.description.agentsmd.root": "工作区指令",
+    "instruction.file.description.agentsmd.folder": "文件夹“{0}”的指令"
+  },
+  "vs/workbench/contrib/chat/common/promptSyntax/languageProviders/promptCodeActions": {
+    "renameToAgent": "重命名为 'agent'",
+    "migrateToAgent": "迁移到自定义智能体文件",
+    "updateToolName": "更新为“{0}”",
+    "expandToolNames": "展开为 {0} 个工具",
+    "updateAllToolNames": "更新所有工具名称"
+  },
+  "vs/workbench/contrib/chat/common/promptSyntax/languageProviders/promptHeaderAutocompletion": {
+    "promptHeaderAutocompletion.addHeader": "添加提示词头部",
+    "promptHeaderAutocompletion.handoffsExample": "交接示例"
+  },
+  "vs/workbench/contrib/chat/common/promptSyntax/languageProviders/promptHovers": {
+    "promptHeader.instructions.name": "在界面中显示的指令文件名称。如果未设置，则从文件名派生。",
+    "promptHeader.instructions.description": "指令文件的说明。它可用于提供关于指令的额外上下文或信息，并会作为提示词的一部分传递给语言模型。",
+    "promptHeader.instructions.applyToRange": "一个或多个描述指令适用文件范围的 glob 模式(以逗号分隔)。当上下文中包含匹配其中一个或多个模式的文件时，将自动把此文件添加到提示词中。如希望始终添加此文件，请使用 `**`。\n示例: `**/*.ts`, `**/*.js`, `client/**`",
+    "promptHeader.agent.name": "在界面中显示的智能体名称。",
+    "promptHeader.agent.description": "自定义智能体的说明，包括它的功能以及何时使用它。",
+    "promptHeader.agent.argumentHint": "argument-hint 描述此自定义智能体期望或支持的输入内容。",
+    "promptHeader.agent.model": "指定运行此自定义智能体的模型。",
+    "promptHeader.agent.tools": "此自定义智能体有权访问的工具集。",
+    "promptHeader.agent.target": "tools 等头部属性适用的目标平台。可选值为 `github-copilot` 和 `vscode`。",
+    "promptHeader.agent.infer": "是否可将该智能体用作子智能体。",
+    "promptHeader.prompt.name": "提示词的名称，同时也是运行此提示词的斜杠命令名称。",
+    "promptHeader.prompt.description": "可复用提示词的说明，包括它的功能以及何时使用它。",
+    "promptHeader.prompt.argumentHint": "argument-hint 描述此提示词期望或支持的输入内容。",
+    "promptHeader.prompt.model": "在此提示词中使用的模型。",
+    "promptHeader.prompt.tools": "在此提示词中使用的工具。",
+    "toolSetName": "工具集: {0}\n\n",
+    "promptHeader.agent.model.githubCopilot": "注意: 当目标为 github-copilot 时不会使用此属性。",
+    "modelName": "- 名称: {0}",
+    "modelFamily": "- 系列: {0}",
+    "modelVendor": "- 厂商: {0}",
+    "promptHeader.prompt.agent.builtInDesc": "内置智能体",
+    "promptHeader.prompt.agent.customDesc": "自定义智能体",
+    "promptHeader.prompt.agent.description": "运行此提示词时使用的智能体。",
+    "promptHeader.prompt.agent.builtin": "**内置智能体:**",
+    "promptHeader.prompt.agent.custom": "**自定义智能体:**",
+    "promptHeader.agent.handoffs": "智能体完成任务后可执行交接操作。",
+    "promptHeader.agent.handoffs.githubCopilot": "注意: 当目标为 github-copilot 时不会使用此属性。"
+  },
+  "vs/workbench/contrib/chat/common/promptSyntax/languageProviders/promptValidator": {
+    "promptValidator.chatModesRenamedToAgents": "对话模式已更名为智能体，请将此文件移动到 {0}",
+    "promptValidator.chatModesRenamedToAgentsNoMove": "对话模式已更名为智能体，请将该文件移动到 {0}",
+    "promptValidator.invalidFileReference": "无效的文件引用“{0}”。",
+    "promptValidator.fileNotFound": "在“{1}”未找到文件“{0}”。",
+    "promptValidator.deprecatedVariableReference": "工具或工具集“{0}”已重命名，请改用“{1}”。",
+    "promptValidator.deprecatedVariableReferenceMultipleNames": "工具或工具集“{0}”已重命名，请改用以下工具: {1}",
+    "promptValidator.unknownVariableReference": "未知的工具或工具集“{0}”。",
+    "promptValidator.disabledTool": "还需要在头部中启用工具或工具集“{0}”。",
+    "promptValidator.unknownAttribute.prompt": "提示文件不支持属性“{0}”。支持的属性: {1}。",
+    "promptValidator.unknownAttribute.github-agent": "自定义 GitHub Copilot 智能体文件不支持属性“{0}”。支持的属性: {1}。",
+    "promptValidator.ignoredAttribute.vscode-agent": "在 VS Code 中本地运行时将忽略属性“{0}”。",
+    "promptValidator.unknownAttribute.vscode-agent": "VS Code 智能体文件不支持属性“{0}”。支持的属性: {1}。",
+    "promptValidator.unknownAttribute.instructions": "指令文件不支持属性“{0}”。支持的属性: {1}。",
+    "promptValidator.nameMustBeString": "'name' 属性必须是字符串。",
+    "promptValidator.nameShouldNotBeEmpty": "'name' 属性不能为空。",
+    "promptValidator.descriptionMustBeString": "'description' 属性必须是字符串。",
+    "promptValidator.descriptionShouldNotBeEmpty": "'description' 属性不应为空。",
+    "promptValidator.argumentHintMustBeString": "'argument-hint' 属性必须是字符串。",
+    "promptValidator.argumentHintShouldNotBeEmpty": "'argument-hint' 属性不应为空。",
+    "promptValidator.modelMustBeString": "'model' 属性必须是字符串。",
+    "promptValidator.modelMustBeNonEmpty": "'model' 属性必须是非空字符串。",
+    "promptValidator.modelNotFound": "未知模型“{0}”。",
+    "promptValidator.modelNotSuited": "模型“{0}”不适用于智能体模式。",
+    "promptValidator.modeDeprecated": "'mode' 属性已弃用，请改用 'agent' 属性。",
+    "promptValidator.modeDeprecated.useAgent": "'mode' 属性已弃用，请将其重命名为 'agent'。",
+    "promptValidator.attributeMustBeString": "'{0}' 属性必须是字符串。",
+    "promptValidator.attributeMustBeNonEmpty": "'{0}' 属性必须是非空字符串。",
+    "promptValidator.agentNotFound": "未知智能体“{0}”。可用智能体: {1}。",
+    "promptValidator.toolsOnlyInAgent": "仅在使用智能体时支持 'tools' 属性，该属性将被忽略。",
+    "promptValidator.toolsMustBeArrayOrMap": "'tools' 属性必须是数组。",
+    "promptValidator.eachToolMustBeString": "'tools' 属性中的每个工具名称都必须是字符串。",
+    "promptValidator.toolDeprecated": "工具或工具集“{0}”已重命名，请改用“{1}”。",
+    "promptValidator.toolDeprecatedMultipleNames": "工具或工具集“{0}”已重命名，请改用以下工具: {1}",
+    "promptValidator.toolNotFound": "未知工具“{0}”。",
+    "promptValidator.applyToMustBeString": "'applyTo' 属性必须是字符串。",
+    "promptValidator.applyToMustBeValidGlob": "'applyTo' 属性必须是有效的 glob 模式。",
+    "promptValidator.excludeAgentMustBeArray": "'excludeAgent' 属性必须是数组。",
+    "promptValidator.handoffsMustBeArray": "'handoffs' 属性必须是数组。",
+    "promptValidator.eachHandoffMustBeObject": "'handoffs' 属性中的每一项都必须是包含 'label'、'agent'、'prompt' 以及可选 'send' 的对象。",
+    "promptValidator.handoffLabelMustBeNonEmptyString": "handoff 中的 'label' 属性必须是非空字符串。",
+    "promptValidator.handoffAgentMustBeNonEmptyString": "handoff 中的 'agent' 属性必须是非空字符串。",
+    "promptValidator.handoffPromptMustBeString": "handoff 中的 'prompt' 属性必须是字符串。",
+    "promptValidator.handoffSendMustBeBoolean": "handoff 中的 'send' 属性必须是布尔值。",
+    "promptValidator.handoffShowContinueOnMustBeBoolean": "handoff 中的 'showContinueOn' 属性必须是布尔值。",
+    "promptValidator.unknownHandoffProperty": "handoff 对象中存在未知属性“{0}”。支持的属性有 'label'、'agent'、'prompt' 以及可选的 'send'、'showContinueOn'。",
+    "promptValidator.missingHandoffProperties": "handoff 对象缺少必需属性 {0}。",
+    "promptValidator.inferMustBeBoolean": "'infer' 属性必须是布尔值。",
+    "promptValidator.targetMustBeString": "'target' 属性必须是字符串。",
+    "promptValidator.targetMustBeNonEmpty": "'target' 属性必须是非空字符串。",
+    "promptValidator.targetInvalidValue": "'target' 属性必须是以下值之一: {0}。"
+  },
+  "vs/workbench/contrib/chat/common/promptSyntax/service/promptsServiceImpl": {
+    "user-data-dir.capitalized": "用户数据",
+    "extension.with.id": "扩展: {0}"
+  },
+  "vs/workbench/contrib/chat/common/tools/runSubagentTool": {
+    "tool.runSubagent.displayName": "运行子智能体",
+    "tool.runSubagent.userDescription": "在独立的子智能体上下文中运行任务，以高效组织任务并管理上下文窗口。"
+  },
+  "vs/workbench/contrib/chat/common/tools/tools": {
+    "toolset.custom-agent": "将任务委派给其他智能体"
+  },
+  "vs/workbench/contrib/codeEditor/browser/emptyTextEditorHint/emptyTextEditorHint": {
+    "globalRulesHint": "在此编写智能体的全局规则",
+    "localRulesHint": "[[单击]]将此文件添加到 .gitignore",
+    "mcpConfigFileHint": "此文件应包含一个用于指定 MCP 配置的 JSON 对象。"
+  },
+  "vs/workbench/contrib/codeEditor/browser/quickaccess/gotoLineQuickAccess": {
+    "gotoOffsetQuickAccess": "转到偏移量",
+    "gotoOffset": "转到偏移量..."
+  },
+  "vs/workbench/contrib/comments/browser/commentGlyphWidget": {
+    "editorOverviewRuler.commentDraftForeground": "包含草稿批注的批注线程在编辑器概览标尺中的装饰颜色。此颜色应为不透明。",
+    "editorGutterCommentDraftGlyphForeground": "包含草稿批注的批注线程在编辑器装订线中的批注字形装饰颜色。"
+  },
+  "vs/workbench/contrib/debug/browser/breakpointsView": {
+    "dataBreakpointAddrOrder": "结束位置 ({1}) 应大于起始位置 ({0})"
+  },
+  "vs/workbench/contrib/debug/browser/debugChatIntegration": {
+    "chatContext.debugSession": "调试会话...",
+    "selectDebugData": "选择要附加的调试数据",
+    "expressionValue": "表达式值...",
+    "watchExpressions": "监视表达式",
+    "allVariablesInScope": "{0} 中的所有变量",
+    "typeExpression": "输入要求值的表达式...",
+    "noDebugSession": "没有活动调试会话",
+    "noResult": "无结果",
+    "evaluationError": "求值错误",
+    "addToChat": "添加到对话"
+  },
+  "vs/workbench/contrib/debug/browser/welcomeView": {
+    "customizeRunAndDebug2": "若要自定义“运行和调试”，请[创建 launch.json 文件]({0})。",
+    "customizeRunAndDebugOpenFolder2": "若要自定义“运行和调试”，请[打开文件夹]({0})并创建 launch.json 文件。"
+  },
+  "vs/workbench/contrib/extensions/browser/extensions.contribution": {
+    "extensionsRequestTimeout": "控制从应用市场获取扩展时 HTTP 请求的超时时间(毫秒)"
+  },
+  "vs/workbench/contrib/extensions/browser/extensionsActions": {
+    "Antigravity for Web": "Web 版 {0}",
+    "extension disabled because of unification": "所有 GitHub Copilot 功能现均通过 GitHub Copilot Chat 扩展提供。如需暂时停用此扩展统一，请切换 {0} 设置。"
+  },
+  "vs/workbench/contrib/extensions/browser/extensionsWorkbenchService": {
+    "not compatible": "此扩展与 {0} 不兼容。"
+  },
+  "vs/workbench/contrib/inlineChat/browser/inlineChatController": {
+    "responseWasEmpty": "响应为空",
+    "placeholder": "生成代码",
+    "placeholderWithSelection": "修改所选代码",
+    "loading": "正在处理...",
+    "fixN": "修复附加的问题",
+    "fix1": "修复附加的问题"
+  },
+  "vs/workbench/contrib/inlineChat/browser/inlineChatSessionServiceImpl": {
+    "name": "内联对话转面板对话",
+    "confirm.title": "是否要在对话视图中继续?",
+    "confirm": "是否要在对话视图中继续?",
+    "confirm.detail": "内联对话适用于单文件代码更改。请在对话视图中继续你的请求，或针对内联对话重新表述。",
+    "confirm.yes": "在对话视图中继续",
+    "confirm.cancel": "取消",
+    "chat.remove.confirmation.checkbox": "不再询问",
+    "resetChoice.label": "重置“将内联对话移至面板对话”的选择"
+  },
+  "vs/workbench/contrib/inlineChat/browser/inlineChatWidget": {
+    "feedbackThanks": "感谢你的反馈!",
+    "termsDisclaimer": "继续使用 {0} Copilot，即表示你同意 {1} 的[条款]({2})和[隐私声明]({3})"
+  },
+  "vs/workbench/contrib/inlineChat/common/inlineChat": {
+    "inlineChatHasNotebookInline": "是否存在用于笔记本单元格的智能体",
+    "inlineChatHasNotebookAgent": "是否存在用于笔记本单元格的智能体"
+  },
+  "vs/workbench/contrib/issue/browser/baseIssueReporterService": {
+    "antigravityHandlesIssues": "{0} 在 GitHub 之外处理问题反馈。",
+    "antigravityHandlesIssuesDescription": "感谢你帮助改进 {0}! 请单击下方按钮打开 {0} 的问题/反馈报告程序。"
+  },
+  "vs/workbench/contrib/jetskiArtifactsCustomEditor/browser/jetskiArtifactsCustomEditor.contribution": {
+    "jetskiArtifacts": "{0} 产物视图"
+  },
+  "vs/workbench/contrib/jetskiEasyReload/browser/jetskiEasyReload.contribution": {
+    "reloadWindow": "重新加载窗口",
+    "confirmReloadMessage": "确定要重新加载窗口吗?",
+    "reloadButton": "重新加载(&&R)"
+  },
+  "vs/workbench/contrib/jetskiReviewChangesCustomEditor/browser/jetskiReviewChangesEditor.contribution": {
+    "antigravityReviewChanges": "{0} 审查更改"
+  },
+  "vs/workbench/contrib/jetskiTrace/electron-browser/jetskiTrace.contribution": {
+    "antigravity.clearAndDisableTracing": "清除并禁用工作台跟踪",
+    "antigravity.enableTracing": "启用(或重新启用)工作台跟踪"
+  },
+  "vs/workbench/contrib/logs/electron-browser/logs.contribution": {
+    "downloadDiagnostics": "下载 {0} 诊断信息",
+    "IDE": "{0}",
+    "getDiagnostics": "获取 {0} 诊断信息",
+    "openAntigravityExtensionLogsFolder": "打开 {0} 扩展日志文件夹"
+  },
+  "vs/workbench/contrib/markdown/common/markdownColors": {
+    "markdownAlertNoteForeground": "Markdown 中“注意(Note)”提示框的前景颜色。",
+    "markdownAlertTipForeground": "Markdown 中“提示(Tip)”提示框的前景颜色。",
+    "markdownAlertImportantForeground": "Markdown 中“重要(Important)”提示框的前景颜色。",
+    "markdownAlertWarningForeground": "Markdown 中“警告(Warning)”提示框的前景颜色。",
+    "markdownAlertCautionForeground": "Markdown 中“当心(Caution)”提示框的前景颜色。"
+  },
+  "vs/workbench/contrib/mcp/browser/mcpCommands": {
+    "mcp.command.browse.tooltip": "浏览 MCP 服务器",
+    "mcp.skipCurrentAutostart": "跳过当前自动启动"
+  },
+  "vs/workbench/contrib/mcp/browser/mcpCommandsAddConfiguration": {
+    "mcp.target.placeholder": "选择配置目标"
+  },
+  "vs/workbench/contrib/mcp/browser/mcpElicitationService": {
+    "mcp.elicit.url.title": "需要授权",
+    "mcp.elicit.url.instruction": "是否打开此 URL?",
+    "mcp.elicit.url.open": "打开 {0}",
+    "mcp.elicit.url.instruction2": "这将打开 {0}",
+    "mcp.elicit.url.open2": "打开 URL"
+  },
+  "vs/workbench/contrib/mcp/browser/mcpResourceQuickAccess": {
+    "goBack": "返回 ↩"
+  },
+  "vs/workbench/contrib/mcp/browser/mcpServerActions": {
+    "installInWorkspace": "在工作区中安装",
+    "install in workspace folder": "工作区文件夹",
+    "mcp.target.workspace": "工作区",
+    "mcp.target.title": "选择 MCP 服务器的安装位置",
+    "installInRemote": "安装 (远程)",
+    "installInRemoteLabel": "安装在 {0}"
+  },
+  "vs/workbench/contrib/mcp/browser/mcpServersView": {
+    "mcp.welcome.settings.tooltip": "打开设置",
+    "mcp.gallery.enableDialog.setting": "此功能当前处于预览阶段。你可随时通过设置 {0} 将其禁用。",
+    "mcp.welcome.enableGalleryButton": "启用 MCP 服务器市场",
+    "mcp.gallery.enableDialog.title": "启用 MCP 服务器市场?",
+    "mcp.gallery.enableDialog.enable": "启用",
+    "mcp.gallery.enableDialog.cancel": "取消",
+    "no extensions found": "未找到 MCP 服务器。"
+  },
+  "vs/workbench/contrib/mcp/browser/mcpWorkbenchService": {
+    "disabled - all not allowed": "此 MCP 服务器已禁用，因为编辑器配置禁止所有 MCP 服务器。请检查你的[设置]({0})。",
+    "disabled - some not allowed": "此 MCP 服务器已禁用，因为编辑器配置禁止启用它。请检查你的[设置]({0})。"
+  },
+  "vs/workbench/contrib/mcp/common/discovery/extensionMcpDiscovery": {
+    "invalidWhen": "期望 'when' 为非空字符串。"
+  },
+  "vs/workbench/contrib/mcp/common/mcpConfiguration": {
+    "mcp.discovery.source.antigravity": "Antigravity",
+    "mcp.discovery.source.antigravity.config": "Antigravity 配置 (`~/.codeium/antigravity/mcp_config.json`)",
+    "vscode.extension.contributes.mcp.when": "启用此集合必须为 true 的条件。"
+  },
+  "vs/workbench/contrib/multiDiffEditor/browser/actions": {
+    "goToNextChange": "转到下一个更改",
+    "goToPreviousChange": "转到上一个更改"
+  },
+  "vs/workbench/contrib/notebook/browser/contrib/find/notebookFind": {
+    "notebook.findNext.fromWidget": "查找下一个",
+    "notebook.findPrevious.fromWidget": "查找上一个"
+  },
+  "vs/workbench/contrib/notebook/browser/controller/cellOutputActions": {
+    "notebookActions.saveOutputImage": "保存图像",
+    "imageFiles": "图像文件"
+  },
+  "vs/workbench/contrib/notebook/browser/notebookIcons": {
+    "saveIcon": "将内容保存到磁盘的图标"
+  },
+  "vs/workbench/contrib/preferences/browser/preferences.contribution": {
+    "editorSettings": "编辑器设置",
+    "editorSettingsDescription": "常规编辑器、工作台和功能首选项",
+    "antigravitySettings": "Antigravity 设置",
+    "antigravitySettingsDescription": "打开 Antigravity 设置面板",
+    "selectSettings": "选择要打开的设置"
+  },
+  "vs/workbench/contrib/preferences/browser/preferencesWidgets": {
+    "antigravitySettings": "{0} 设置"
+  },
+  "vs/workbench/contrib/preferences/browser/settingsEditorSettingIndicators": {
+    "advancedLabel": "高级"
+  },
+  "vs/workbench/contrib/preferences/browser/settingsSearchMenu": {
+    "stableSettings": "稳定版",
+    "stableSettingsSearchTooltip": "显示稳定版设置",
+    "previewSettings": "预览版",
+    "previewSettingsSearchTooltip": "显示预览版设置",
+    "experimental": "实验性",
+    "experimentalSettingsSearchTooltip": "显示实验性设置",
+    "advancedSettingsSearch": "高级",
+    "advancedSettingsSearchTooltip": "显示高级设置"
+  },
+  "vs/workbench/contrib/preferences/common/preferences": {
+    "advancedIndicatorDescription": "高级设置: 此设置适用于高级场景和配置。仅在明确了解其作用时再进行修改。"
+  },
+  "vs/workbench/contrib/quickaccess/browser/commandsQuickAccess": {
+    "commandsQuickAccess.askInChat": "在对话中询问: {0}",
+    "commandsQuickAccess.configureAskInChatSetting": "配置可见性"
+  },
+  "vs/workbench/contrib/remote/browser/remoteIndicator": {
+    "cloudtop.startActions": "Cloudtop"
+  },
+  "vs/workbench/contrib/scm/browser/scm.contribution": {
+    "scm.repositories.selectionMode.multiple": "可同时选择多个存储库。",
+    "scm.repositories.selectionMode.single": "一次只能选择一个存储库。",
+    "scm.repositories.selectionMode": "控制在“源代码管理存储库”视图中存储库的选择模式。",
+    "scm.repositories.explorer": "控制是否在“源代码管理存储库”视图中显示存储库产物。此功能为实验性功能，仅当 {0} 设为 `{1}` 时生效。",
+    "scm.graph.showIncomingChanges": "控制是否在源代码管理图视图中显示传入更改。",
+    "scm.graph.showOutgoingChanges": "控制是否在源代码管理图视图中显示传出更改。",
+    "scmEditorResolveMergeConflict": "使用 AI 解决冲突"
+  },
+  "vs/workbench/contrib/scm/browser/scmHistory": {
+    "incomingChanges": "传入更改",
+    "outgoingChanges": "传出更改"
+  },
+  "vs/workbench/contrib/scm/browser/scmHistoryViewPane": {
+    "incomingChanges": "传入更改",
+    "outgoingChanges": "传出更改"
+  },
+  "vs/workbench/contrib/scm/browser/scmViewPane": {
+    "repositorySingleSelectionMode": "选择单个存储库",
+    "repositoryMultiSelectionMode": "选择多个存储库"
+  },
+  "vs/workbench/contrib/tasks/browser/abstractTaskService": {
+    "task.longRunningTaskCompletedWithLabel": "任务“{0}”已完成，耗时 {1}。",
+    "task.longRunningTaskCompleted": "任务已完成，耗时 {0}。",
+    "task.longRunningTaskDurationMinutesSeconds": "{0}分 {1}秒",
+    "task.longRunningTaskDurationMinutes": "{0}分",
+    "task.longRunningTaskDurationSeconds": "{0}秒"
+  },
+  "vs/workbench/contrib/tasks/browser/task.contribution": {
+    "task.NotifyWindowOnTaskCompletion": "控制当窗口失去焦点时，任务完成前触发操作系统通知的最小运行时间(毫秒)。设为 -1 禁用通知；设为 0 始终显示通知(包括窗口角标和通知弹窗)。"
+  },
+  "vs/workbench/contrib/tasks/common/jsonSchema_v2": {
+    "JsonSchema.tasks.presentation.preserveTerminalName": "控制任务完成后是否在终端中保留任务名称。"
+  },
+  "vs/workbench/contrib/terminal/browser/terminalActions": {
+    "workbench.action.terminal.maybeCopySelection": "复制所选内容 (无警告)"
+  },
+  "vs/workbench/contrib/terminal/browser/terminalTabsChatEntry": {
+    "terminal.tabs.chatEntryTooltip": "显示隐藏的对话终端",
+    "terminal.tabs.chatEntryLabelSingle": "{0} 个隐藏终端",
+    "terminal.tabs.chatEntryLabelPlural": "{0} 个隐藏终端",
+    "terminal.tabs.chatEntryAriaLabelSingle": "显示 1 个隐藏的对话终端",
+    "terminal.tabs.chatEntryAriaLabelPlural": "显示 {0} 个隐藏的对话终端"
+  },
+  "vs/workbench/contrib/terminal/browser/xterm/decorationAddon": {
+    "terminal.attachToChat": "附加到对话"
+  },
+  "vs/workbench/contrib/terminal/browser/xterm/decorationStyles": {
+    "terminalCommandDecoration.unknown": "未知",
+    "terminalCommandDecoration.running": "正在运行",
+    "terminalPromptCommandSuccess.": "命令已执行 {0} "
+  },
+  "vs/workbench/contrib/terminal/common/terminal": {
+    "vscode.extension.contributes.terminal.completionProviders": "定义激活扩展时将注册的终端补全提供程序。",
+    "vscode.extension.contributes.terminal.completionProviders.description": "关于补全提供程序功能的说明。这将在设置界面中显示。"
+  },
+  "vs/workbench/contrib/terminal/common/terminalColorRegistry": {
+    "terminal.hoverHighlightBackground": "悬停显示时单词下方的高亮颜色。此颜色不得为完全不透明，以免遮挡底层装饰。"
+  },
+  "vs/workbench/contrib/terminal/common/terminalConfiguration": {
+    "terminal.integrated.shellIntegration.timeout": "配置启动后等待 Shell 集成就绪的时长(毫秒)，超时则判定不可用。设为 {0} 表示等待最短时间 (500ms)；默认值 {1} 表示根据是否启用 Shell 集成注入及是否为远程窗口动态决定等待时间。如刻意禁用了 Shell 集成可调小此值，如 Shell 启动很慢可调大此值。",
+    "terminal.integrated.shellIntegration.quickFixEnabled": "启用 Shell 集成后，为终端命令启用快速修复，将在提示符左侧显示灯泡或闪光图标。",
+    "terminal.integrated.developer.ptyHost.latency": "应用于对 PTY 主机所有调用的模拟延迟(毫秒)。适用于测试高延迟环境下的终端行为。",
+    "terminal.integrated.developer.ptyHost.startupDelay": "PTY 主机进程的模拟启动延迟(毫秒)。适用于测试启动缓慢环境下的终端初始化行为。",
+    "terminal.integrated.developer.devMode": "为终端启用开发者模式，显示 Shell 集成序列的额外调试信息与可视化效果。"
+  },
+  "vs/workbench/contrib/terminal/common/terminalContextKey": {
+    "terminalCascadeTerminalFocusContextKey": "焦点是否位于智能体面板中的某个终端上。"
+  },
+  "vs/workbench/contrib/terminal/common/terminalStrings": {
+    "workbench.action.terminal.focusInstance": "聚焦终端",
+    "workbench.action.terminal.revealCommand": "在终端中显示命令"
+  },
+  "vs/workbench/contrib/terminalContrib/chat/browser/terminalChat": {
+    "terminalHasChatTerminals": "是否存在任何对话终端。",
+    "terminalHasHiddenChatTerminals": "是否存在任何隐藏的对话终端。"
+  },
+  "vs/workbench/contrib/terminalContrib/chat/browser/terminalChatActions": {
+    "chat.focusMostRecentTerminal": "对话: 聚焦最近的终端",
+    "chat.focusMostRecentTerminalOutput": "对话: 聚焦最近的终端输出",
+    "viewHiddenChatTerminals": "查看隐藏的对话终端",
+    "terminalCategory2": "终端",
+    "chatTerminal.lastCommand": "上次: {0}",
+    "selectChatTerminal": "选择要显示并聚焦的对话终端",
+    "showChatTerminals.title": "对话终端"
+  },
+  "vs/workbench/contrib/terminalContrib/chatAgentTools/browser/runInTerminalHelpers": {
+    "allowSession": "允许此会话中的所有命令",
+    "allowSessionTooltip": "允许此工具在当前会话中无需确认直接运行。"
+  },
+  "vs/workbench/contrib/terminalContrib/chatAgentTools/browser/tools/commandLineAnalyzer/commandLineAutoApproveAnalyzer": {
+    "autoApprove.session": "已为此会话自动批准",
+    "autoApprove.session.disable": "禁用",
+    "runInTerminal.promptInjectionDisclaimer": "Web 内容可能包含恶意代码或尝试提示词注入攻击。",
+    "ruleTooltip": "在设置中查看规则",
+    "autoApprove.global": "已由设置 {0} 自动批准",
+    "ruleTooltip.global": "查看设置",
+    "autoApprove.rule": "已由规则 {0} 自动批准",
+    "autoApprove.rules": "已由规则 {0} 自动批准",
+    "autoApproveDenied.rule": "规则 {0} 拒绝自动批准",
+    "autoApproveDenied.rules": "规则 {0} 拒绝自动批准"
+  },
+  "vs/workbench/contrib/terminalContrib/chatAgentTools/browser/tools/commandLineAnalyzer/commandLineFileWriteAnalyzer": {
+    "runInTerminal.fileWriteBlockedDisclaimer": "检测到无法自动批准的文件写入操作: {0}",
+    "runInTerminal.fileWriteDisclaimer": "检测到文件写入操作: {0}"
+  },
+  "vs/workbench/contrib/terminalContrib/chatAgentTools/browser/tools/runInTerminalConfirmationTool": {
+    "confirmTerminalCommandTool.displayName": "确认终端命令",
+    "confirmTerminalCommandTool.userDescription": "用于确认终端命令的工具"
+  },
+  "vs/workbench/contrib/terminalContrib/chatAgentTools/browser/tools/task/createAndRunTaskTool": {
+    "createTask": "将创建包含命令 `{1}` 的任务 `{0}`{2}。"
+  },
+  "vs/workbench/contrib/terminalContrib/chatAgentTools/browser/tools/task/runTaskTool": {
+    "chat.taskNotFound": "未找到任务: `{0}`",
+    "chat.taskAlreadyRunning": "任务 `{0}` 已在运行中。",
+    "chat.noTerminal": "任务已启动，但未找到 `{0}` 对应的终端",
+    "chat.taskAlreadyActive": "该任务已在运行中。",
+    "chat.taskIsAlreadyRunning": "`{0}` 已在运行中。",
+    "chat.taskWasAlreadyRunning": "`{0}` 此前已在运行中。",
+    "chat.runningTask": "正在运行 `{0}`",
+    "chat.startedTask": "已启动 `{0}`",
+    "chat.ranTask": "已运行 `{0}`",
+    "chat.allowTaskRunTitle": "允许运行任务?",
+    "chat.allowTaskRunMsg": "允许运行任务 `{0}`?"
+  },
+  "vs/workbench/contrib/terminalContrib/chatAgentTools/common/terminalChatAgentToolsConfiguration": {
+    "terminalChatAgentProfile.path": "Shell 可执行文件的路径。",
+    "autoApproveMode.description": "控制是否允许在“在终端中运行”工具中使用自动批准。",
+    "autoApprove.defaults": "请注意，系统存在一组默认的允许和拒绝命令规则。可考虑将 {0} 设为 {1} 以忽略所有默认规则，确保不与你的自定义规则冲突。请自行承担此操作风险，默认拒绝规则旨在防止你误运行危险命令。",
+    "ignoreDefaultAutoApproveRules.description": "是否忽略由 {0} 定义的“在终端中运行”工具内置默认自动批准规则。启用后，“在终端中运行”工具将忽略默认规则集中的规则，但仍遵循用户、远程和工作区设置中定义的规则。请自行承担使用风险，默认自动批准规则旨在保护你免于运行危险命令。",
+    "blockFileWrites.never": "允许所有检测到的文件写入。",
+    "blockFileWrites.outsideWorkspace": "阻止在工作区外检测到的文件写入。这取决于 Shell 集成功能是否正常工作以确定终端当前工作目录。",
+    "blockFileWrites.all": "阻止所有检测到的文件写入。",
+    "blockFileWrites.description": "控制是否在“在终端中运行”工具中阻止检测到的文件写入操作。检测到后，无论该命令通常是否会被自动批准，都将要求显式批准。请注意这无法检测所有可能的文件写入方式，当前支持检测的方式为:\n\n- 文件重定向 (通过 bash 或 PowerShell tree-sitter 语法检测)",
+    "shellIntegrationTimeout.deprecated": "请改用 {0}",
+    "terminalChatAgentProfile.linux": "在 Linux 上供对话智能体的“在终端中运行”工具使用的终端配置文件。",
+    "terminalChatAgentProfile.osx": "在 macOS 上供对话智能体的“在终端中运行”工具使用的终端配置文件。",
+    "terminalChatAgentProfile.windows": "在 Windows 上供对话智能体的“在终端中运行”工具使用的终端配置文件。",
+    "outputLocation.description": "显示“在终端中运行”工具会话输出的位置。",
+    "outputLocation.terminal": "运行命令时显示终端。",
+    "outputLocation.none": "不要自动显示终端。"
+  },
+  "vs/workbench/contrib/terminalContrib/suggest/browser/terminal.suggest.contribution": {
+    "workbench.action.terminal.triggerSuggest": "触发建议"
+  },
+  "vs/workbench/contrib/terminalContrib/suggest/browser/terminalSymbolIcons": {
+    "terminalSymbolIcon.symbolTextForeground": "纯文本建议的前景颜色。这些图标将显示在终端建议小组件中。",
+    "terminalSymbolSymboTextIcon": "终端建议小组件中纯文本建议的图标。"
+  },
+  "vs/workbench/contrib/terminalContrib/suggest/common/terminalSuggestConfiguration": {
+    "suggest.insertTrailingSpace": "控制在接受建议并重新触发建议后是否自动插入空格。文件夹和符号链接文件夹绝不会附加尾随空格。",
+    "suggest.provider.title": "显示来自 {0} 的建议。",
+    "suggest.providersEnabledByDefault": "控制键入时自动显示哪些建议。默认启用所有建议提供程序。"
+  },
+  "vs/workbench/contrib/terminalContrib/voice/browser/terminalVoiceActions": {
+    "terminal.voice.enableSpeechExtension": "是否启用语音扩展?",
+    "enableExtension": "启用扩展",
+    "terminal.voice.installSpeechExtension": "是否要安装由 'Microsoft' 发布的 'VS Code Speech' 扩展?",
+    "installExtension": "安装扩展",
+    "terminal.voice.detail": "麦克风支持需要此扩展。"
+  },
+  "vs/workbench/contrib/testing/browser/codeCoverageDecorations": {
+    "testing.goToNextMissedLine": "转到下一个未覆盖行",
+    "testing.goToPreviousMissedLine": "转到上一个未覆盖行",
+    "testing.goToNextMissedLineDesc": "导航到下一个未被测试覆盖的行。",
+    "testing.goToPreviousMissedLineDesc": "导航到上一个未被测试覆盖的行。"
+  },
+  "vs/workbench/contrib/testing/browser/testExplorerActions": {
+    "testing.toggleResultsViewLayout": "切换树视图位置"
+  },
+  "vs/workbench/contrib/testing/common/configuration": {
+    "testing.resultsView.layout": "控制测试结果视图的布局。",
+    "testing.resultsView.layout.treeRight": "在右侧显示测试运行树，在左侧显示详细信息。",
+    "testing.resultsView.layout.treeLeft": "在左侧显示测试运行树，在右侧显示详细信息。"
+  },
+  "vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted": {
+    "antigravityStart": "快捷方式",
+    "showMoreAntigravityShortcuts": "显示更多...",
+    "showMore": "更多...",
+    "antigravityOnboarding": "入门引导"
+  },
+  "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent": {
+    "antigravityStart.acceptCompletion.title": "接受自动补全",
+    "antigravityStart.acceptCompletion.description": "按 Tab 接受自动补全",
+    "antigravityStart.openAntigravityCommand.title": "触发命令",
+    "antigravityStart.openAntigravityCommand.description": "触发命令",
+    "antigravityStart.openChatView.title": "与智能体一起编写代码",
+    "antigravityStart.openChatView.description": "与智能体一起编写代码",
+    "antigravityStart.openDocumentation.title": "打开文档",
+    "antigravityStart.openDocumentation.description": "打开文档",
+    "antigravityStart.finishIDESetup.title": "完成 IDE 设置",
+    "antigravityStart.finishIDESetup.description": "完成 IDE 设置",
+    "antigravityStart.signInToAntigravity.title": "登录 {0}",
+    "antigravityStart.SignInToAntigravity.description": "登录 {0}",
+    "gettingStarted.copilotSetup.terms": "继续使用 {0} Copilot，即表示你同意 {1} 的[条款]({2})和[隐私声明]({3})"
+  },
+  "vs/workbench/contrib/workspace/browser/workspace.contribution": {
+    "useStrictModeRecommendation": "如果你想让智能体在不受信任的工作区中探索，建议通过设置窗口启用严格模式。详情请参阅[严格模式文档](https://antigravity.google/docs/strict-mode)。"
+  },
+  "vs/workbench/electron-browser/actions/developerActions": {
+    "showContentTracing": "显示内容跟踪"
+  },
+  "vs/workbench/electron-browser/actions/windowActions": {
+    "closeActive": "关闭当前窗口",
+    "closeOtherWindows": "关闭其他窗口"
+  },
+  "vs/workbench/electron-browser/desktop.contribution": {
+    "migrateIdeSettings": "迁移旧版设置",
+    "migrateIdeConversations": "迁移旧版对话"
+  },
+  "vs/workbench/electron-browser/window": {
+    "macoseolmessage": "{1} 上的 {0} 将很快停止接收更新，请考虑升级你的 macOS 版本。"
+  },
+  "vs/workbench/services/actions/common/menusExtensionPoint": {
+    "menus.scmSourceControlInline": "源代码管理存储库菜单",
+    "menus.artifactGroupContext": "源代码管理产物分组上下文菜单",
+    "menus.artifactContext": "源代码管理产物上下文菜单",
+    "menus.multiDiffEditorContent": "叠加在多文件差异编辑器上的显眼按钮",
+    "menus.chatEditingSessionChangesToolbar": "用于会话更改的对话编辑小组件工具栏菜单。",
+    "menus.chatSessionsNewSession": "新建对话会话的菜单。"
+  },
+  "vs/workbench/services/dialogs/browser/simpleFileDialog": {
+    "remoteFileDialog.placeholder": "文件夹路径"
+  },
+  "vs/workbench/services/extensionManagement/common/extensionManagementService": {
+    "Antigravity for Web": "Web 版 {0}"
+  },
+  "vs/workbench/services/userDataProfile/common/userDataProfileIcons": {
+    "settingsViewDropdownIcon": "设置下拉菜单图标。"
+  }
+}
